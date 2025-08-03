@@ -1,0 +1,558 @@
+{
+  "chapter": 2,
+  "title": "Trắc nghiệm ôn tập Chương 2 – Ngôn ngữ SQL",
+  "description": "Bài trắc nghiệm về Ngôn ngữ SQL (DDL, DML, DCL, JOIN, SUBQUERY,...)",
+  "timeLimit": 30,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Lệnh nào sau đây được dùng để tạo bảng trong SQL?",
+      "options": [
+        "A. INSERT TABLE",
+        "B. CREATE TABLE",
+        "C. MAKE TABLE",
+        "D. NEW TABLE"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 2,
+      "question": "Câu lệnh DELETE dùng để làm gì?",
+      "options": [
+        "A. Thêm dữ liệu mới",
+        "B. Cập nhật dữ liệu",
+        "C. Xóa dữ liệu",
+        "D. Tạo bảng mới"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 3,
+      "question": "Từ khóa nào được dùng để truy xuất dữ liệu?",
+      "options": [
+        "A. SELECT",
+        "B. UPDATE",
+        "C. DELETE",
+        "D. DROP"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 4,
+      "question": "DDL là viết tắt của?",
+      "options": [
+        "A. Data Direct Language",
+        "B. Data Definition Language",
+        "C. Data Description Level",
+        "D. Database Description Logic"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 5,
+      "question": "Câu lệnh nào thuộc nhóm DML?",
+      "options": [
+        "A. CREATE",
+        "B. DROP",
+        "C. UPDATE",
+        "D. ALTER"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 6,
+      "question": "Để thay đổi cấu trúc bảng, ta dùng lệnh nào?",
+      "options": [
+        "A. ALTER TABLE",
+        "B. MODIFY STRUCTURE",
+        "C. CHANGE TABLE",
+        "D. UPDATE TABLE"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 7,
+      "question": "Để xóa một bảng khỏi cơ sở dữ liệu, dùng lệnh?",
+      "options": [
+        "A. REMOVE TABLE",
+        "B. DELETE TABLE",
+        "C. DROP TABLE",
+        "D. ERASE TABLE"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 8,
+      "question": "Câu lệnh nào dùng để thêm bản ghi mới vào bảng?",
+      "options": [
+        "A. INSERT INTO",
+        "B. ADD ROW",
+        "C. APPEND TO",
+        "D. NEW RECORD"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 9,
+      "question": "DCL dùng để làm gì?",
+      "options": [
+        "A. Định nghĩa dữ liệu",
+        "B. Quản lý quyền truy cập",
+        "C. Xử lý truy vấn",
+        "D. Tạo chỉ mục"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 10,
+      "question": "Lệnh GRANT có tác dụng gì?",
+      "options": [
+        "A. Xóa dữ liệu",
+        "B. Gán quyền truy cập",
+        "C. Tạo khóa chính",
+        "D. Nhập dữ liệu"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 11,
+      "question": "Mệnh đề WHERE dùng để?",
+      "options": [
+        "A. Tạo bảng",
+        "B. Lọc dữ liệu",
+        "C. Nhóm dữ liệu",
+        "D. Xóa bảng"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 12,
+      "question": "Lệnh nào dùng để cập nhật dữ liệu trong bảng?",
+      "options": [
+        "A. CHANGE",
+        "B. EDIT",
+        "C. UPDATE",
+        "D. MODIFY"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 13,
+      "question": "Mệnh đề GROUP BY dùng để?",
+      "options": [
+        "A. Nhóm dữ liệu theo điều kiện",
+        "B. Lọc dữ liệu",
+        "C. Sắp xếp dữ liệu",
+        "D. Kết hợp bảng"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 14,
+      "question": "Câu lệnh nào xóa toàn bộ dữ liệu trong bảng nhưng giữ lại cấu trúc?",
+      "options": [
+        "A. DROP",
+        "B. DELETE",
+        "C. ERASE",
+        "D. TRUNCATE"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 15,
+      "question": "Từ khóa nào để sắp xếp dữ liệu?",
+      "options": [
+        "A. ORDER BY",
+        "B. SORT BY",
+        "C. GROUP BY",
+        "D. ARRANGE"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 16,
+      "question": "Phép nối INNER JOIN trả về gì?",
+      "options": [
+        "A. Tất cả bản ghi từ cả hai bảng",
+        "B. Bản ghi chỉ có ở bảng trái",
+        "C. Bản ghi trùng khớp ở cả hai bảng",
+        "D. Không có bản ghi nào"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 17,
+      "question": "Để kết hợp dữ liệu từ hai bảng không trùng nhau dùng?",
+      "options": [
+        "A. UNION",
+        "B. INTERSECT",
+        "C. JOIN",
+        "D. GROUP BY"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 18,
+      "question": "Mệnh đề HAVING dùng với?",
+      "options": [
+        "A. WHERE",
+        "B. ORDER BY",
+        "C. GROUP BY",
+        "D. SELECT"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 19,
+      "question": "Lệnh SELECT COUNT(*) làm gì?",
+      "options": [
+        "A. Tính tổng",
+        "B. Đếm số dòng",
+        "C. Nhóm dữ liệu",
+        "D. Tìm dữ liệu lớn nhất"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 20,
+      "question": "Subquery là gì?",
+      "options": [
+        "A. Một truy vấn con nằm trong truy vấn khác",
+        "B. Một bảng phụ",
+        "C. Một thủ tục lưu trữ",
+        "D. Một lệnh kiểm tra"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 21,
+      "question": "Lệnh nào sau đây dùng để lấy dữ liệu không trùng lặp?",
+      "options": [
+        "A. DISTINCT",
+        "B. UNIQUE",
+        "C. ONLY",
+        "D. DIFFERENT"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 22,
+      "question": "Câu lệnh SQL nào dùng để đổi tên bảng?",
+      "options": [
+        "A. RENAME TABLE",
+        "B. ALTER NAME",
+        "C. MODIFY TABLE",
+        "D. UPDATE NAME"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 23,
+      "question": "Lệnh nào dùng để thu hồi quyền đã cấp?",
+      "options": [
+        "A. DENY",
+        "B. CANCEL",
+        "C. REVOKE",
+        "D. REMOVE"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 24,
+      "question": "Để tính trung bình một cột dùng hàm nào?",
+      "options": [
+        "A. SUM()",
+        "B. AVG()",
+        "C. COUNT()",
+        "D. MEAN()"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 25,
+      "question": "Hàm MAX() trả về gì?",
+      "options": [
+        "A. Giá trị nhỏ nhất",
+        "B. Giá trị lớn nhất",
+        "C. Giá trị gần đúng",
+        "D. Giá trị đầu tiên"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 26,
+      "question": "Để kết hợp các dòng văn bản dùng hàm?",
+      "options": [
+        "A. ADD()",
+        "B. CONCAT()",
+        "C. MERGE()",
+        "D. TEXTJOIN()"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 27,
+      "question": "Hàm COUNT(*) trả về?",
+      "options": [
+        "A. Tổng giá trị số",
+        "B. Số lượng dòng",
+        "C. Giá trị trung bình",
+        "D. Tên bảng"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 28,
+      "question": "Lệnh SELECT TOP 5 * FROM TABLE làm gì?",
+      "options": [
+        "A. Lấy 5 dòng đầu tiên",
+        "B. Lấy dòng thứ 5",
+        "C. Lấy 5 cột đầu",
+        "D. Xóa 5 dòng đầu"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 29,
+      "question": "Để kiểm tra giá trị NULL dùng?",
+      "options": [
+        "A. = NULL",
+        "B. IS NULL",
+        "C. == NULL",
+        "D. EQUAL NULL"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 30,
+      "question": "Trong SQL, LIKE dùng để?",
+      "options": [
+        "A. Tìm kiếm theo mẫu",
+        "B. So sánh bằng",
+        "C. Gán giá trị",
+        "D. Tạo bảng tạm"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 31,
+      "question": "Mệnh đề BETWEEN dùng để?",
+      "options": [
+        "A. Chia bảng",
+        "B. So sánh giá trị trong khoảng",
+        "C. Gán giá trị",
+        "D. Tạo khóa ngoại"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 32,
+      "question": "Lệnh SQL có thể lồng nhau không?",
+      "options": [
+        "A. Có, gọi là subquery",
+        "B. Không, chỉ được 1 cấp",
+        "C. Chỉ dùng trong DDL",
+        "D. Chỉ áp dụng trong JOIN"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 33,
+      "question": "LEFT JOIN trả về gì?",
+      "options": [
+        "A. Dữ liệu trùng khớp hai bảng",
+        "B. Tất cả dữ liệu bảng bên trái + khớp phải",
+        "C. Tất cả dữ liệu bên phải",
+        "D. Dữ liệu NULL"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 34,
+      "question": "FULL JOIN cho kết quả?",
+      "options": [
+        "A. Không có dòng nào",
+        "B. Chỉ những dòng khớp",
+        "C. Tất cả dòng từ cả hai bảng",
+        "D. Dữ liệu bị lọc"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 35,
+      "question": "Câu lệnh nào để tạo chỉ mục?",
+      "options": [
+        "A. CREATE INDEX",
+        "B. ADD KEY",
+        "C. NEW INDEX",
+        "D. MAKE INDEX"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 36,
+      "question": "Từ khóa nào xóa chỉ mục?",
+      "options": [
+        "A. DELETE INDEX",
+        "B. REMOVE INDEX",
+        "C. DROP INDEX",
+        "D. TRUNCATE INDEX"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 37,
+      "question": "Trong truy vấn con, từ khóa dùng là?",
+      "options": [
+        "A. NESTED",
+        "B. SELECT",
+        "C. SUB",
+        "D. IF"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 38,
+      "question": "Với truy vấn con trong WHERE nên dùng?",
+      "options": [
+        "A. EXISTS",
+        "B. GROUP BY",
+        "C. ORDER BY",
+        "D. HAVING"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 39,
+      "question": "DISTINCT chỉ có tác dụng với?",
+      "options": [
+        "A. Bảng tạm",
+        "B. Dòng dữ liệu trùng",
+        "C. Trường khóa",
+        "D. Lệnh UPDATE"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 40,
+      "question": "UNION dùng để?",
+      "options": [
+        "A. Gộp bảng không trùng",
+        "B. Nối dòng lại",
+        "C. Gộp bảng giống nhau",
+        "D. Xóa dòng trùng"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 41,
+      "question": "INTERSECT dùng khi?",
+      "options": [
+        "A. Lấy dữ liệu tồn tại ở 1 bảng",
+        "B. Tìm dòng giống nhau ở 2 bảng",
+        "C. Truy vấn theo điều kiện nhóm",
+        "D. Kết hợp 2 bảng khác tên"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 42,
+      "question": "EXCEPT trong SQL là?",
+      "options": [
+        "A. Lấy dữ liệu khác giữa hai bảng",
+        "B. Xóa dòng NULL",
+        "C. Tách cột từ bảng",
+        "D. Đổi tên bảng"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 43,
+      "question": "Mệnh đề LIMIT dùng để?",
+      "options": [
+        "A. Giới hạn số dòng kết quả",
+        "B. Giới hạn dung lượng bảng",
+        "C. Tăng tốc độ truy vấn",
+        "D. Tạo view"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 44,
+      "question": "SQL injection là?",
+      "options": [
+        "A. Kỹ thuật bảo mật",
+        "B. Lỗi hệ điều hành",
+        "C. Tấn công chèn mã độc vào truy vấn SQL",
+        "D. Tối ưu hóa câu lệnh"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 45,
+      "question": "Cách nào để tránh SQL injection?",
+      "options": [
+        "A. Không dùng SQL",
+        "B. Mã hóa dữ liệu",
+        "C. Dùng prepared statements",
+        "D. Chặn firewall"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 46,
+      "question": "Lệnh nào để cập nhật nhiều dòng?",
+      "options": [
+        "A. UPDATE ... WHERE ...",
+        "B. UPDATE ALL",
+        "C. EDIT *",
+        "D. CHANGE ROWS"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 47,
+      "question": "Hàm NOW() trả về gì?",
+      "options": [
+        "A. Ngày giờ hiện tại",
+        "B. Ngày tạo bảng",
+        "C. Ngày hết hạn",
+        "D. Tên người dùng"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 48,
+      "question": "Câu nào đúng về SQL?",
+      "options": [
+        "A. SQL là ngôn ngữ lập trình",
+        "B. SQL là ngôn ngữ truy vấn có cấu trúc",
+        "C. SQL chỉ dùng trong Oracle",
+        "D. SQL thay thế HTML"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 49,
+      "question": "View là gì trong SQL?",
+      "options": [
+        "A. Một bảng tạm lưu dữ liệu",
+        "B. Một bảng ảo sinh ra từ truy vấn",
+        "C. Một cột đặc biệt",
+        "D. Một hàm logic"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 50,
+      "question": "Để cập nhật dữ liệu trong View, cần?",
+      "options": [
+        "A. View có từ 2 bảng",
+        "B. View có khóa chính",
+        "C. View đơn giản từ một bảng",
+        "D. View dùng GROUP BY"
+      ],
+      "correctAnswer": 2
+    }
+  ]
+}

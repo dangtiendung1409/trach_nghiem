@@ -1,0 +1,558 @@
+{
+  "chapter": 6,
+  "title": "Trắc nghiệm ôn tập Chương 6 – Tối ưu hóa truy vấn",
+  "description": "Bài trắc nghiệm về tối ưu hóa truy vấn trong SQL Server",
+  "timeLimit": 30,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Mục tiêu chính của tối ưu hóa truy vấn là gì?",
+      "options": [
+        "A. Làm đẹp câu lệnh SQL",
+        "B. Rút ngắn thời gian xử lý truy vấn",
+        "C. Giảm kích thước cơ sở dữ liệu",
+        "D. Tăng số lượng bảng"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 2,
+      "question": "Tối ưu hóa truy vấn giúp cải thiện điều gì?",
+      "options": [
+        "A. Kết nối mạng",
+        "B. Tốc độ xử lý và hiệu suất hệ thống",
+        "C. Giao diện người dùng",
+        "D. Tốc độ đánh máy"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 3,
+      "question": "Câu lệnh nào có thể ảnh hưởng đến hiệu suất nếu dùng sai?",
+      "options": [
+        "A. SELECT *",
+        "B. SELECT TOP 1",
+        "C. WHERE ID = 1",
+        "D. SELECT COUNT(*)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 4,
+      "question": "Dùng chỉ mục (index) có thể giúp gì cho truy vấn?",
+      "options": [
+        "A. Làm chậm truy vấn",
+        "B. Giúp hệ điều hành",
+        "C. Tăng tốc độ truy vấn",
+        "D. Xóa dữ liệu trùng"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 5,
+      "question": "Câu nào KHÔNG đúng về chỉ mục (index)?",
+      "options": [
+        "A. Index làm tăng hiệu suất đọc dữ liệu",
+        "B. Index làm giảm hiệu suất ghi dữ liệu",
+        "C. Index không ảnh hưởng đến hiệu năng",
+        "D. Index giúp tăng tốc truy vấn có điều kiện"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 6,
+      "question": "Câu nào sau đây KHÔNG nên dùng để truy vấn dữ liệu lớn?",
+      "options": [
+        "A. SELECT * FROM Table",
+        "B. SELECT cột_cụ_thể FROM Table",
+        "C. WHERE điều_kiện",
+        "D. Sử dụng INDEX phù hợp"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 7,
+      "question": "Câu lệnh nào có thể làm giảm hiệu suất nếu bảng không có chỉ mục?",
+      "options": [
+        "A. SELECT *",
+        "B. UPDATE WHERE",
+        "C. DELETE WHERE",
+        "D. Tất cả các phương án trên"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 8,
+      "question": "Khi nào việc sử dụng VIEW sẽ tăng hiệu suất?",
+      "options": [
+        "A. Khi VIEW chỉ là SELECT đơn giản",
+        "B. Khi VIEW thay cho JOIN phức tạp được tái sử dụng",
+        "C. Khi VIEW lưu dữ liệu độc lập",
+        "D. Khi VIEW không có WHERE"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 9,
+      "question": "Cách tốt nhất để giới hạn số dòng trả về trong truy vấn?",
+      "options": [
+        "A. WHERE LIMIT",
+        "B. SELECT TOP / LIMIT / FETCH FIRST",
+        "C. SELECT COUNT(*)",
+        "D. ORDER BY"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 10,
+      "question": "Khi truy vấn có điều kiện tìm kiếm trên cột không được index, điều gì xảy ra?",
+      "options": [
+        "A. Hệ thống tự động tạo chỉ mục",
+        "B. Hiệu suất giảm do quét toàn bảng (table scan)",
+        "C. Tăng tốc độ do truy cập tuần tự",
+        "D. Dữ liệu không truy vấn được"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 11,
+      "question": "Phân tích truy vấn (Query Plan) được dùng để?",
+      "options": [
+        "A. Tìm lỗi cú pháp",
+        "B. Hiển thị cách hệ thống thực hiện truy vấn",
+        "C. Sao lưu truy vấn",
+        "D. Tạo stored procedure"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 12,
+      "question": "Lệnh để hiển thị Query Execution Plan trong SQL Server?",
+      "options": [
+        "A. SHOW PLAN",
+        "B. EXPLAIN PLAN",
+        "C. SET SHOWPLAN_ALL ON",
+        "D. DESCRIBE PLAN"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 13,
+      "question": "Điều gì giúp cải thiện JOIN hiệu quả?",
+      "options": [
+        "A. Tránh dùng khóa chính",
+        "B. Dùng JOIN với điều kiện rõ ràng và có chỉ mục",
+        "C. Dùng SELECT * trong JOIN",
+        "D. Dùng nhiều bảng càng tốt"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 14,
+      "question": "Khi dùng nhiều bảng JOIN, điều gì cần lưu ý?",
+      "options": [
+        "A. Tên bảng không cần rõ ràng",
+        "B. Thứ tự bảng không quan trọng",
+        "C. Luôn dùng điều kiện JOIN chính xác và cột có index",
+        "D. Dùng DISTINCT để tối ưu"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 15,
+      "question": "GROUP BY nên đi kèm với?",
+      "options": [
+        "A. WHERE",
+        "B. ORDER BY",
+        "C. HAVING (nếu lọc dữ liệu nhóm)",
+        "D. DISTINCT"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 16,
+      "question": "Khi chỉ cần kiểm tra sự tồn tại của dữ liệu, nên dùng?",
+      "options": [
+        "A. COUNT(*)",
+        "B. SELECT *",
+        "C. EXISTS",
+        "D. SUM()"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 17,
+      "question": "Tạo index trên cột nào sẽ tối ưu hóa truy vấn?",
+      "options": [
+        "A. Cột thường xuyên xuất hiện trong WHERE",
+        "B. Cột dùng trong ORDER BY",
+        "C. Cột dùng JOIN",
+        "D. Tất cả các ý trên"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 18,
+      "question": "Composite Index là gì?",
+      "options": [
+        "A. Index có hai giá trị giống nhau",
+        "B. Index kết hợp từ nhiều cột",
+        "C. Index tự động sinh ra",
+        "D. Index trong bảng hệ thống"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 19,
+      "question": "Index phù hợp giúp truy vấn?",
+      "options": [
+        "A. Chạy chậm hơn",
+        "B. Không có tác dụng",
+        "C. Tăng tốc và giảm tải hệ thống",
+        "D. Gây lỗi cú pháp"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 20,
+      "question": "Quét toàn bảng (Table Scan) xảy ra khi?",
+      "options": [
+        "A. Không có index phù hợp",
+        "B. Có index nhưng không sử dụng",
+        "C. Câu lệnh không tối ưu",
+        "D. Cả 3 đáp án trên"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 21,
+      "question": "Khi sử dụng ORDER BY với cột không có chỉ mục, điều gì xảy ra?",
+      "options": [
+        "A. Tăng hiệu suất",
+        "B. Truy vấn nhanh hơn",
+        "C. Truy vấn có thể chậm do cần sắp xếp dữ liệu",
+        "D. Dữ liệu sai lệch"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 22,
+      "question": "Điều gì giúp phân tích hiệu suất truy vấn?",
+      "options": [
+        "A. Query Execution Plan",
+        "B. SELECT TOP 1000",
+        "C. Bảng tạm",
+        "D. Viết lại stored procedure"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 23,
+      "question": "Tác dụng chính của việc tránh SELECT * là?",
+      "options": [
+        "A. Dễ đọc",
+        "B. Tăng bảo mật",
+        "C. Truy vấn nhanh hơn vì chỉ lấy dữ liệu cần thiết",
+        "D. Không tạo ra lỗi cú pháp"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 24,
+      "question": "Dùng biến thay vì truy vấn động giúp?",
+      "options": [
+        "A. Tăng số lượng dòng trả về",
+        "B. Giảm hiệu suất",
+        "C. Tối ưu hiệu năng và bảo mật",
+        "D. Không có tác dụng"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 25,
+      "question": "Kỹ thuật nào KHÔNG phải là tối ưu hóa truy vấn?",
+      "options": [
+        "A. Tạo chỉ mục",
+        "B. Dùng SELECT *",
+        "C. Dùng EXISTS thay vì COUNT",
+        "D. Phân tích Query Plan"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 26,
+      "question": "Hàm nào ảnh hưởng lớn đến hiệu suất khi dùng không đúng?",
+      "options": [
+        "A. SUM()",
+        "B. COUNT(*)",
+        "C. GETDATE()",
+        "D. LEFT() trong WHERE"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 27,
+      "question": "Việc dùng hàm trên cột được so sánh trong WHERE dẫn đến?",
+      "options": [
+        "A. Tăng hiệu suất",
+        "B. Không ảnh hưởng gì",
+        "C. Mất khả năng sử dụng chỉ mục",
+        "D. Dữ liệu sai"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 28,
+      "question": "Subquery nên dùng khi nào?",
+      "options": [
+        "A. Truy vấn đơn giản",
+        "B. Truy vấn cần lồng nhiều điều kiện",
+        "C. Để tăng tốc độ truy vấn",
+        "D. Để làm đẹp câu lệnh SQL"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 29,
+      "question": "UNION ALL nên được ưu tiên khi?",
+      "options": [
+        "A. Cần loại bỏ bản ghi trùng",
+        "B. Cần giữ lại bản ghi trùng để nhanh hơn",
+        "C. Không có dữ liệu",
+        "D. Truy vấn nhỏ"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 30,
+      "question": "Cách tối ưu khi lọc dữ liệu theo ngày?",
+      "options": [
+        "A. Dùng CONVERT trong WHERE",
+        "B. Lưu trữ dữ liệu dạng chuỗi",
+        "C. So sánh trực tiếp với kiểu ngày",
+        "D. Tìm kiếm theo văn bản"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 31,
+      "question": "Khi lọc nhiều điều kiện OR, nên thay thế bằng?",
+      "options": [
+        "A. JOIN",
+        "B. UNION ALL",
+        "C. Subquery",
+        "D. CTE"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 32,
+      "question": "Dữ liệu lớn nên chia bảng như thế nào?",
+      "options": [
+        "A. Không cần chia",
+        "B. Dùng partition table",
+        "C. Lưu hết vào một bảng",
+        "D. Tạo view phụ"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 33,
+      "question": "Tối ưu hóa truy vấn UPDATE nên dùng thêm?",
+      "options": [
+        "A. WHERE để giới hạn dòng",
+        "B. ORDER BY để sắp xếp",
+        "C. SELECT *",
+        "D. COUNT(*)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 34,
+      "question": "Index nào phù hợp khi cần tìm kiếm khoảng giá trị?",
+      "options": [
+        "A. Clustered Index",
+        "B. Non-clustered Index",
+        "C. Full-text Index",
+        "D. B-Tree Index"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 35,
+      "question": "Việc dùng LIKE '%abc%' ảnh hưởng gì?",
+      "options": [
+        "A. Tăng tốc độ",
+        "B. Làm mất tác dụng của index",
+        "C. Giảm kích thước bảng",
+        "D. Không ảnh hưởng"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 36,
+      "question": "Với dữ liệu tĩnh, nên sử dụng?",
+      "options": [
+        "A. VIEW",
+        "B. INDEXED VIEW",
+        "C. TRIGGER",
+        "D. Bảng tạm"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 37,
+      "question": "Khi sử dụng bảng tạm nhiều lần nên dùng?",
+      "options": [
+        "A. #temp table",
+        "B. @table variable",
+        "C. CTE",
+        "D. VIEW"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 38,
+      "question": "Điều nào sau đây cải thiện hiệu suất khi đọc dữ liệu?",
+      "options": [
+        "A. Không dùng WHERE",
+        "B. Tạo index đúng cột",
+        "C. Sử dụng SELECT *",
+        "D. Lưu dữ liệu vào file Excel"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 39,
+      "question": "CTE (Common Table Expression) phù hợp khi nào?",
+      "options": [
+        "A. Dữ liệu cần phân trang",
+        "B. Dữ liệu nhỏ",
+        "C. Không có index",
+        "D. Truy vấn chỉ 1 lần"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 40,
+      "question": "Khi truy vấn bị chậm bất thường, nên kiểm tra gì?",
+      "options": [
+        "A. Dung lượng ổ cứng",
+        "B. Trình điều khiển chuột",
+        "C. Execution Plan và chỉ mục",
+        "D. Phông chữ"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 41,
+      "question": "Bảng có nhiều truy vấn ghi và đọc nên dùng index gì?",
+      "options": [
+        "A. Non-clustered",
+        "B. Clustered",
+        "C. Không dùng index",
+        "D. UNIQUE"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 42,
+      "question": "Khi dùng nhiều JOIN, loại nào nên đặt ở đầu?",
+      "options": [
+        "A. Bảng nhỏ hơn",
+        "B. Bảng lớn nhất",
+        "C. Bảng hệ thống",
+        "D. Không quan trọng"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 43,
+      "question": "Khi không cần sắp xếp dữ liệu, nên?",
+      "options": [
+        "A. Bỏ ORDER BY nếu không cần thiết",
+        "B. Dùng luôn ORDER BY",
+        "C. Dùng GROUP BY thay thế",
+        "D. Dùng JOIN"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 44,
+      "question": "Tối ưu hóa truy vấn INSERT nên?",
+      "options": [
+        "A. Ghi từng dòng",
+        "B. Dùng batch INSERT",
+        "C. Dùng UPDATE thay vì INSERT",
+        "D. Dùng DELETE"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 45,
+      "question": "Trigger có ảnh hưởng gì đến hiệu suất?",
+      "options": [
+        "A. Không ảnh hưởng",
+        "B. Có thể làm chậm nếu dùng không tối ưu",
+        "C. Tăng tốc độ truy vấn",
+        "D. Gây lỗi"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 46,
+      "question": "Khi query chạy chậm bất ngờ, ngoài index còn phải kiểm tra?",
+      "options": [
+        "A. CPU và RAM",
+        "B. Kết nối Internet",
+        "C. Tên bảng",
+        "D. Font chữ"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 47,
+      "question": "Lưu trữ dữ liệu thừa dẫn đến?",
+      "options": [
+        "A. Không ảnh hưởng",
+        "B. Gây dư thừa và giảm hiệu suất",
+        "C. Dễ tìm kiếm hơn",
+        "D. Tăng tính bảo mật"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 48,
+      "question": "Tạo index không hợp lý gây?",
+      "options": [
+        "A. Giảm tốc độ ghi dữ liệu",
+        "B. Tăng khả năng bảo mật",
+        "C. Không ảnh hưởng",
+        "D. Tăng tốc SELECT"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 49,
+      "question": "Câu nào sau đây tối ưu nhất cho việc đếm số bản ghi?",
+      "options": [
+        "A. SELECT * và đếm tay",
+        "B. SELECT COUNT(*)",
+        "C. SELECT COUNT(ID) nếu ID NOT NULL",
+        "D. Cả B và C đều đúng"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 50,
+      "question": "Một nguyên tắc cơ bản khi tối ưu truy vấn là?",
+      "options": [
+        "A. Tránh truy vấn không có WHERE",
+        "B. Dùng càng nhiều subquery càng tốt",
+        "C. Dùng càng nhiều SELECT * càng tốt",
+        "D. Luôn dùng bảng tạm"
+      ],
+      "correctAnswer": 0
+    }
+  ]
+}

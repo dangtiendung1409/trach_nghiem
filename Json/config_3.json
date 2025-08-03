@@ -1,0 +1,558 @@
+{
+  "chapter": 3,
+  "title": "Trắc nghiệm ôn tập Chương 3 – Lập trình trong SQL Server",
+  "description": "Bài trắc nghiệm về lập trình trong SQL Server (Stored Procedure, Trigger, Function,...)",
+  "timeLimit": 30,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Câu lệnh nào khai báo biến trong SQL Server?",
+      "options": [
+        "A. DEFINE",
+        "B. VAR",
+        "C. DECLARE",
+        "D. LET"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 2,
+      "question": "Từ khóa BEGIN...END dùng để?",
+      "options": [
+        "A. Tạo bảng mới",
+        "B. Định nghĩa giao diện",
+        "C. Bao khối lệnh lập trình",
+        "D. Tạo trigger"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 3,
+      "question": "Câu lệnh IF...ELSE dùng để?",
+      "options": [
+        "A. Khai báo biến",
+        "B. Lặp",
+        "C. Rẽ nhánh điều kiện",
+        "D. Tạo thủ tục"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 4,
+      "question": "Biến hệ thống @@ROWCOUNT trả về?",
+      "options": [
+        "A. Số dòng bị ảnh hưởng bởi lệnh trước",
+        "B. Tổng số bản ghi trong bảng",
+        "C. Tổng số cột",
+        "D. Giá trị khóa chính"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 5,
+      "question": "Để bắt lỗi trong SQL Server dùng cấu trúc nào?",
+      "options": [
+        "A. CATCH...THROW",
+        "B. BEGIN...END",
+        "C. TRY...CATCH",
+        "D. ON ERROR"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 6,
+      "question": "Thủ tục lưu trữ (Stored Procedure) là gì?",
+      "options": [
+        "A. Hàm toán học có sẵn",
+        "B. Câu lệnh định nghĩa bảng",
+        "C. Một đoạn lệnh SQL được lưu và tái sử dụng",
+        "D. Một bảng tạm"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 7,
+      "question": "Câu lệnh tạo thủ tục lưu trữ là?",
+      "options": [
+        "A. CREATE PROCEDURE",
+        "B. MAKE PROC",
+        "C. DEFINE FUNCTION",
+        "D. NEW PROCEDURE"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 8,
+      "question": "Hàm người dùng tự định nghĩa (UDF) trả về gì?",
+      "options": [
+        "A. Một bảng",
+        "B. Một số hoặc chuỗi hoặc bảng",
+        "C. Mã lệnh",
+        "D. Một trigger"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 9,
+      "question": "Trigger là gì?",
+      "options": [
+        "A. Một loại khóa chính",
+        "B. Lệnh được tự động gọi khi có thao tác INSERT/UPDATE/DELETE",
+        "C. Bảng tạm thời",
+        "D. Hàm hệ thống"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 10,
+      "question": "Trigger AFTER INSERT thực thi khi nào?",
+      "options": [
+        "A. Trước khi dữ liệu được thêm",
+        "B. Sau khi dữ liệu được thêm thành công",
+        "C. Khi gọi thủ tục",
+        "D. Khi xóa dữ liệu"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 11,
+      "question": "Từ khóa WHILE dùng để làm gì?",
+      "options": [
+        "A. Rẽ nhánh điều kiện",
+        "B. Khai báo biến",
+        "C. Lặp theo điều kiện",
+        "D. Tạo bảng tạm"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 12,
+      "question": "Hàm GETDATE() trả về?",
+      "options": [
+        "A. Mã người dùng",
+        "B. Thời gian hiện tại của hệ thống",
+        "C. Tên bảng hiện tại",
+        "D. Cột ngày tháng"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 13,
+      "question": "Để dừng vòng lặp WHILE, ta dùng từ khóa nào?",
+      "options": [
+        "A. CONTINUE",
+        "B. RETURN",
+        "C. BREAK",
+        "D. END"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 14,
+      "question": "TRY...CATCH có thể dùng để?",
+      "options": [
+        "A. Chia bảng",
+        "B. Tạo chỉ mục",
+        "C. Bắt lỗi và xử lý ngoại lệ",
+        "D. Tạo view"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 15,
+      "question": "Hàm hệ thống @@ERROR trả về?",
+      "options": [
+        "A. Tên lỗi",
+        "B. Dòng xảy ra lỗi",
+        "C. Mã lỗi của câu lệnh gần nhất",
+        "D. Loại lỗi cú pháp"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 16,
+      "question": "Trong stored procedure, RETURN có tác dụng?",
+      "options": [
+        "A. Thoát khỏi vòng lặp",
+        "B. Trả về giá trị và kết thúc thủ tục",
+        "C. Tạo khóa chính",
+        "D. Đóng bảng"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 17,
+      "question": "Để tạo hàm trả về bảng dùng?",
+      "options": [
+        "A. SCALAR FUNCTION",
+        "B. TABLE FUNCTION",
+        "C. FUNCTION AS TABLE",
+        "D. RETURNS TABLE"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 18,
+      "question": "Sự khác nhau giữa FUNCTION và PROCEDURE?",
+      "options": [
+        "A. Function không nhận tham số",
+        "B. Procedure không trả giá trị",
+        "C. Function bắt buộc có RETURN",
+        "D. Procedure chỉ dùng SELECT"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 19,
+      "question": "Hàm SCALAR trả về?",
+      "options": [
+        "A. Bảng dữ liệu",
+        "B. Một giá trị đơn",
+        "C. Nhiều bảng",
+        "D. Một lỗi"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 20,
+      "question": "Biến bắt đầu bằng ký hiệu gì trong T-SQL?",
+      "options": [
+        "A. #",
+        "B. $",
+        "C. @",
+        "D. %"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 21,
+      "question": "Biến cục bộ được sử dụng trong phạm vi nào?",
+      "options": [
+        "A. Trong toàn bộ cơ sở dữ liệu",
+        "B. Trong toàn bộ hệ thống",
+        "C. Trong khối lệnh hiện tại",
+        "D. Trong máy chủ"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 22,
+      "question": "Biến bảng (@table) dùng để làm gì?",
+      "options": [
+        "A. Lưu dữ liệu tạm thời dạng bảng trong khối lệnh",
+        "B. Lưu lỗi truy vấn",
+        "C. Tạo khóa chính",
+        "D. Tạo view"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 23,
+      "question": "Từ khóa CONTINUE trong vòng lặp WHILE có tác dụng gì?",
+      "options": [
+        "A. Thoát vòng lặp",
+        "B. Tiếp tục vòng lặp với điều kiện mới",
+        "C. Nhảy đến dòng đầu tiên của vòng lặp",
+        "D. Dừng vòng lặp vĩnh viễn"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 24,
+      "question": "Hàm ISNULL(expr1, expr2) trả về gì?",
+      "options": [
+        "A. expr1 nếu không null, ngược lại expr2",
+        "B. expr1 nếu null",
+        "C. expr2 nếu expr1 là số",
+        "D. expr2 nếu expr1 là chuỗi"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 25,
+      "question": "Câu lệnh tạo biến bảng là?",
+      "options": [
+        "A. DECLARE @T TABLE (...)",
+        "B. CREATE @T TABLE",
+        "C. MAKE TABLE @T",
+        "D. TABLE T AS"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 26,
+      "question": "Trigger có thể dùng để kiểm tra điều kiện nào?",
+      "options": [
+        "A. Dữ liệu đầu vào hợp lệ",
+        "B. Kết quả hàm hệ thống",
+        "C. Thay đổi giao diện",
+        "D. Dung lượng ổ đĩa"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 27,
+      "question": "Từ khóa RAISERROR dùng để làm gì?",
+      "options": [
+        "A. Tạo lỗi tùy chỉnh",
+        "B. Gỡ lỗi hệ thống",
+        "C. Kết thúc giao dịch",
+        "D. Gửi dữ liệu đi"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 28,
+      "question": "Các loại trigger phổ biến là?",
+      "options": [
+        "A. BEFORE và AFTER",
+        "B. INSERT, UPDATE, DELETE",
+        "C. START, STOP",
+        "D. CALL, EXEC"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 29,
+      "question": "Trigger được gán vào đâu?",
+      "options": [
+        "A. Toàn bộ cơ sở dữ liệu",
+        "B. Một thủ tục",
+        "C. Một bảng cụ thể",
+        "D. Tất cả bảng hệ thống"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 30,
+      "question": "Một thủ tục lưu trữ có thể có bao nhiêu tham số?",
+      "options": [
+        "A. Không giới hạn",
+        "B. Tối đa 2",
+        "C. Tối đa 10",
+        "D. Chỉ 1"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 31,
+      "question": "Câu lệnh gọi thủ tục trong SQL Server?",
+      "options": [
+        "A. CALL",
+        "B. EXEC",
+        "C. RUN",
+        "D. START"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 32,
+      "question": "Hàm GETUTCDATE() trả về gì?",
+      "options": [
+        "A. Ngày giờ địa phương",
+        "B. Ngày giờ hệ điều hành",
+        "C. Ngày giờ theo UTC",
+        "D. Ngày giờ máy chủ"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 33,
+      "question": "Hàm COALESCE() tương tự như?",
+      "options": [
+        "A. CASE",
+        "B. IF",
+        "C. ISNULL",
+        "D. WHILE"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 34,
+      "question": "Trong thủ tục, để trả về giá trị dùng từ khóa?",
+      "options": [
+        "A. OUTPUT",
+        "B. RETURN",
+        "C. EXIT",
+        "D. YIELD"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 35,
+      "question": "Có thể tạo trigger trên view không?",
+      "options": [
+        "A. Có",
+        "B. Không",
+        "C. Tùy phiên bản SQL",
+        "D. Chỉ khi có khóa chính"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 36,
+      "question": "Biến hệ thống @@TRANCOUNT trả về gì?",
+      "options": [
+        "A. Tổng số dòng",
+        "B. Số lượng giao dịch hiện tại",
+        "C. Số lỗi cú pháp",
+        "D. Số dòng lỗi"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 37,
+      "question": "Từ khóa OUTPUT dùng để?",
+      "options": [
+        "A. Gửi giá trị từ thủ tục ra ngoài",
+        "B. Tạo bảng kết quả",
+        "C. Ghi log hệ thống",
+        "D. Tạo view"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 38,
+      "question": "Có thể dùng SELECT để gán giá trị cho biến không?",
+      "options": [
+        "A. Có",
+        "B. Không",
+        "C. Tùy server",
+        "D. Chỉ khi dùng hàm"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 39,
+      "question": "Hàm hệ thống @@IDENTITY trả về?",
+      "options": [
+        "A. ID cuối cùng được cập nhật",
+        "B. Tên bảng hiện tại",
+        "C. Tên người dùng",
+        "D. Dòng đầu tiên trong bảng"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 40,
+      "question": "BEGIN TRAN dùng để?",
+      "options": [
+        "A. Bắt đầu giao dịch",
+        "B. Tạo bảng",
+        "C. Chạy thủ tục",
+        "D. Tạo biến"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 41,
+      "question": "COMMIT TRAN dùng để?",
+      "options": [
+        "A. Hủy giao dịch",
+        "B. Tạo khóa chính",
+        "C. Kết thúc và lưu giao dịch",
+        "D. Xem dữ liệu"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 42,
+      "question": "ROLLBACK TRAN có tác dụng?",
+      "options": [
+        "A. Xóa dữ liệu tạm",
+        "B. Hủy bỏ giao dịch chưa hoàn tất",
+        "C. Ghi log",
+        "D. Sao lưu dữ liệu"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 43,
+      "question": "Biến hệ thống @@VERSION trả về gì?",
+      "options": [
+        "A. Phiên bản hệ điều hành",
+        "B. Phiên bản SQL Server",
+        "C. Phiên bản phần cứng",
+        "D. Tên ổ đĩa"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 44,
+      "question": "Khi lỗi xảy ra trong TRY, phần CATCH sẽ?",
+      "options": [
+        "A. Không chạy",
+        "B. Bị bỏ qua",
+        "C. Tự động thực hiện",
+        "D. Ghi log"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 45,
+      "question": "Lệnh SET NOCOUNT ON dùng để?",
+      "options": [
+        "A. Ẩn thông báo số dòng bị ảnh hưởng",
+        "B. Bắt buộc log",
+        "C. Xóa dòng NULL",
+        "D. Tạo biến"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 46,
+      "question": "Sử dụng biến TABLE thường trong?",
+      "options": [
+        "A. Truy vấn đơn giản",
+        "B. Dữ liệu dạng ảnh",
+        "C. Câu lệnh xóa",
+        "D. Giao dịch lớn"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 47,
+      "question": "Từ khóa WITH ENCRYPTION dùng để?",
+      "options": [
+        "A. Mã hóa dữ liệu người dùng",
+        "B. Mã hóa nội dung thủ tục hoặc hàm",
+        "C. Tạo bảng mới",
+        "D. Mã hóa file log"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 48,
+      "question": "Có thể dùng trigger cho bảng hệ thống không?",
+      "options": [
+        "A. Có",
+        "B. Không",
+        "C. Tùy máy chủ",
+        "D. Khi bật chế độ hệ thống"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 49,
+      "question": "Sự kiện nào không thể gán trigger?",
+      "options": [
+        "A. INSERT",
+        "B. SELECT",
+        "C. DELETE",
+        "D. UPDATE"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 50,
+      "question": "Trigger INSTEAD OF dùng để?",
+      "options": [
+        "A. Thay thế thao tác DML thông thường",
+        "B. Xóa bảng",
+        "C. Tạo hàm",
+        "D. Khóa bảng tạm thời"
+      ],
+      "correctAnswer": 0
+    }
+  ]
+}

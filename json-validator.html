@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JSON Validator - Kiểm tra file JSON</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+      rel="stylesheet"
+    />
+    <style>
+      body {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        min-height: 100vh;
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      }
+      .card {
+        border: none;
+        border-radius: 15px;
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+      }
+      .json-input {
+        font-family: "Courier New", monospace;
+        font-size: 14px;
+        min-height: 300px;
+      }
+      .error-line {
+        background-color: #ffebee;
+        border-left: 4px solid #f44336;
+      }
+      .success-line {
+        background-color: #e8f5e8;
+        border-left: 4px solid #4caf50;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container py-4">
+      <div class="row justify-content-center">
+        <div class="col-lg-10">
+          <div class="card">
+            <div class="card-header bg-primary text-white">
+              <h3 class="mb-0">
+                <i class="fas fa-check-circle me-2"></i>
+                JSON Validator - Kiểm tra file JSON trắc nghiệm
+              </h3>
+            </div>
+            <div class="card-body">
+              <div class="row">
+                <div class="col-md-6">
+                  <h5>Nhập JSON:</h5>
+                  <textarea
+                    id="jsonInput"
+                    class="form-control json-input"
+                    placeholder="Dán JSON vào đây..."
+                  ></textarea>
+                  <div class="mt-3">
+                    <button
+                      class="btn btn-primary me-2"
+                      onclick="validateJSON()"
+                    >
+                      <i class="fas fa-check me-2"></i>Kiểm tra
+                    </button>
+                    <button
+                      class="btn btn-outline-secondary"
+                      onclick="loadSample()"
+                    >
+                      <i class="fas fa-file-code me-2"></i>Tải mẫu
+                    </button>
+                    <button
+                      class="btn btn-outline-success"
+                      onclick="formatJSON()"
+                    >
+                      <i class="fas fa-magic me-2"></i>Format
+                    </button>
+                  </div>
+                </div>
+                <div class="col-md-6">
+                  <h5>Kết quả:</h5>
+                  <div
+                    id="result"
+                    class="border rounded p-3"
+                    style="min-height: 300px; background-color: #f8f9fa"
+                  >
+                    <p class="text-muted">
+                      Kết quả kiểm tra sẽ hiển thị ở đây...
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <hr />
+
+              <div class="row">
+                <div class="col-12">
+                  <h5>Cấu trúc JSON yêu cầu:</h5>
+                  <div class="bg-light p-3 rounded">
+                    <pre><code>{
+  "title": "Tiêu đề bài trắc nghiệm",
+  "description": "Mô tả bài trắc nghiệm",
+  "timeLimit": 30,  // tùy chọn
+  "questions": [
+    {
+      "id": 1,
+      "question": "Nội dung câu hỏi?",
+      "options": ["A", "B", "C", "D"],
+      "correctAnswer": 0,  // index của đáp án đúng (0-3)
+      "explanation": "Giải thích"  // tùy chọn
+    }
+  ]
+}</code></pre>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+      function validateJSON() {
+        const jsonInput = document.getElementById("jsonInput").value.trim();
+        const resultDiv = document.getElementById("result");
+
+        if (!jsonInput) {
+          showResult("Vui lòng nhập JSON để kiểm tra!", "warning");
+          return;
+        }
+
+        try {
+          // Parse JSON
+          const data = JSON.parse(jsonInput);
+
+          // Validate structure
+          const validationResult = validateQuizStructure(data);
+
+          if (validationResult.isValid) {
+            showResult(
+              `
+                        <div class="text-success">
+                            <h6><i class="fas fa-check-circle me-2"></i>JSON hợp lệ!</h6>
+                            <ul class="list-unstyled">
+                                <li><strong>Tiêu đề:</strong> ${
+                                  data.title || "Không có"
+                                }</li>
+                                <li><strong>Số câu hỏi:</strong> ${
+                                  data.questions.length
+                                }</li>
+                                <li><strong>Thời gian:</strong> ${
+                                  data.timeLimit || "Không giới hạn"
+                                } phút</li>
+                            </ul>
+                            <div class="mt-3">
+                                <button class="btn btn-success btn-sm" onclick="downloadJSON()">
+                                    <i class="fas fa-download me-2"></i>Tải xuống
+                                </button>
+                            </div>
+                        </div>
+                    `,
+              "success"
+            );
+          } else {
+            showResult(
+              `
+                        <div class="text-danger">
+                            <h6><i class="fas fa-exclamation-triangle me-2"></i>Lỗi validation:</h6>
+                            <ul>
+                                ${validationResult.errors
+                                  .map((error) => `<li>${error}</li>`)
+                                  .join("")}
+                            </ul>
+                        </div>
+                    `,
+              "error"
+            );
+          }
+        } catch (error) {
+          showResult(
+            `
+                    <div class="text-danger">
+                        <h6><i class="fas fa-times-circle me-2"></i>Lỗi cú pháp JSON:</h6>
+                        <p>${error.message}</p>
+                    </div>
+                `,
+            "error"
+          );
+        }
+      }
+
+      function validateQuizStructure(data) {
+        const errors = [];
+
+        // Check basic structure
+        if (!data || typeof data !== "object") {
+          errors.push("Dữ liệu phải là một object");
+          return { isValid: false, errors };
+        }
+
+        // Check questions array
+        if (!data.questions) {
+          errors.push('Thiếu trường "questions"');
+        } else if (!Array.isArray(data.questions)) {
+          errors.push('Trường "questions" phải là một mảng');
+        } else if (data.questions.length === 0) {
+          errors.push('Mảng "questions" không được rỗng');
+        } else {
+          // Validate each question
+          data.questions.forEach((question, index) => {
+            if (!question || typeof question !== "object") {
+              errors.push(`Câu hỏi ${index + 1}: phải là một object`);
+              return;
+            }
+
+            if (!question.question || typeof question.question !== "string") {
+              errors.push(
+                `Câu hỏi ${
+                  index + 1
+                }: thiếu hoặc sai kiểu dữ liệu trường "question"`
+              );
+            }
+
+            if (!question.options) {
+              errors.push(`Câu hỏi ${index + 1}: thiếu trường "options"`);
+            } else if (!Array.isArray(question.options)) {
+              errors.push(
+                `Câu hỏi ${index + 1}: trường "options" phải là một mảng`
+              );
+            } else if (question.options.length < 2) {
+              errors.push(`Câu hỏi ${index + 1}: phải có ít nhất 2 đáp án`);
+            } else if (question.options.length > 10) {
+              errors.push(`Câu hỏi ${index + 1}: không được có quá 10 đáp án`);
+            }
+
+            if (
+              question.correctAnswer === undefined ||
+              question.correctAnswer === null
+            ) {
+              errors.push(`Câu hỏi ${index + 1}: thiếu trường "correctAnswer"`);
+            } else if (typeof question.correctAnswer !== "number") {
+              errors.push(
+                `Câu hỏi ${index + 1}: trường "correctAnswer" phải là số`
+              );
+            } else if (
+              question.correctAnswer < 0 ||
+              question.correctAnswer >= question.options.length
+            ) {
+              errors.push(
+                `Câu hỏi ${index + 1}: "correctAnswer" phải từ 0 đến ${
+                  question.options.length - 1
+                }`
+              );
+            }
+
+            // Check options are not empty
+            if (question.options) {
+              question.options.forEach((option, optIndex) => {
+                if (
+                  !option ||
+                  typeof option !== "string" ||
+                  option.trim() === ""
+                ) {
+                  errors.push(
+                    `Câu hỏi ${index + 1}, đáp án ${
+                      optIndex + 1
+                    }: không được rỗng`
+                  );
+                }
+              });
+            }
+          });
+        }
+
+        // Check optional fields
+        if (data.title && typeof data.title !== "string") {
+          errors.push('Trường "title" phải là chuỗi');
+        }
+
+        if (data.description && typeof data.description !== "string") {
+          errors.push('Trường "description" phải là chuỗi');
+        }
+
+        if (
+          data.timeLimit !== undefined &&
+          (typeof data.timeLimit !== "number" || data.timeLimit <= 0)
+        ) {
+          errors.push('Trường "timeLimit" phải là số dương');
+        }
+
+        return {
+          isValid: errors.length === 0,
+          errors: errors,
+        };
+      }
+
+      function showResult(content, type) {
+        const resultDiv = document.getElementById("result");
+        resultDiv.innerHTML = content;
+
+        // Add appropriate styling
+        resultDiv.className = "border rounded p-3";
+        if (type === "success") {
+          resultDiv.classList.add("border-success", "bg-light");
+        } else if (type === "error") {
+          resultDiv.classList.add("border-danger", "bg-light");
+        } else if (type === "warning") {
+          resultDiv.classList.add("border-warning", "bg-light");
+        }
+      }
+
+      function loadSample() {
+        const sampleJSON = `{
+  "title": "Bài trắc nghiệm mẫu",
+  "description": "Bài trắc nghiệm với 3 câu hỏi cơ bản",
+  "questions": [
+    {
+      "id": 1,
+      "question": "1 + 1 = ?",
+      "options": ["1", "2", "3", "4"],
+      "correctAnswer": 1,
+      "explanation": "1 + 1 = 2"
+    },
+    {
+      "id": 2,
+      "question": "Màu của bầu trời là gì?",
+      "options": ["Đỏ", "Xanh", "Vàng", "Đen"],
+      "correctAnswer": 1,
+      "explanation": "Bầu trời thường có màu xanh"
+    },
+    {
+      "id": 3,
+      "question": "Thủ đô Việt Nam là gì?",
+      "options": ["Hà Nội", "Hồ Chí Minh", "Đà Nẵng", "Huế"],
+      "correctAnswer": 0,
+      "explanation": "Hà Nội là thủ đô của Việt Nam"
+    }
+  ]
+}`;
+
+        document.getElementById("jsonInput").value = sampleJSON;
+        showResult(
+          "Đã tải JSON mẫu. Bạn có thể chỉnh sửa và kiểm tra.",
+          "info"
+        );
+      }
+
+      function formatJSON() {
+        const jsonInput = document.getElementById("jsonInput");
+        const value = jsonInput.value.trim();
+
+        if (!value) {
+          showResult("Vui lòng nhập JSON để format!", "warning");
+          return;
+        }
+
+        try {
+          const parsed = JSON.parse(value);
+          const formatted = JSON.stringify(parsed, null, 2);
+          jsonInput.value = formatted;
+          showResult("Đã format JSON thành công!", "success");
+        } catch (error) {
+          showResult(`Lỗi format: ${error.message}`, "error");
+        }
+      }
+
+      function downloadJSON() {
+        const jsonInput = document.getElementById("jsonInput").value;
+        const blob = new Blob([jsonInput], { type: "application/json" });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement("a");
+        a.href = url;
+        a.download = "quiz.json";
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        URL.revokeObjectURL(url);
+      }
+
+      // Auto-validate on paste
+      document
+        .getElementById("jsonInput")
+        .addEventListener("paste", function () {
+          setTimeout(validateJSON, 100);
+        });
+
+      // Load sample on page load
+      window.addEventListener("load", loadSample);
+    </script>
+  </body>
+</html>

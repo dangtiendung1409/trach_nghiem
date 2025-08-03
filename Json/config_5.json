@@ -1,0 +1,558 @@
+{
+  "chapter": 5,
+  "title": "Trắc nghiệm ôn tập Chương 5 – An toàn dữ liệu, sao lưu và phục hồi",
+  "description": "Bài trắc nghiệm về an toàn dữ liệu, sao lưu và phục hồi trong SQL Server",
+  "timeLimit": 30,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Mục đích của sao lưu dữ liệu là gì?",
+      "options": [
+        "A. Tăng dung lượng lưu trữ",
+        "B. Phòng ngừa mất mát dữ liệu",
+        "C. Giảm tốc độ truy cập",
+        "D. Hỗ trợ tối ưu hóa truy vấn"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 2,
+      "question": "Lệnh BACKUP DATABASE dùng để?",
+      "options": [
+        "A. Phục hồi cơ sở dữ liệu",
+        "B. Sao lưu toàn bộ cơ sở dữ liệu",
+        "C. Xóa cơ sở dữ liệu",
+        "D. Di chuyển cơ sở dữ liệu"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 3,
+      "question": "Lệnh RESTORE DATABASE thực hiện điều gì?",
+      "options": [
+        "A. Tối ưu dữ liệu",
+        "B. Phục hồi dữ liệu từ bản sao lưu",
+        "C. Nén dữ liệu",
+        "D. Tạo báo cáo thống kê"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 4,
+      "question": "Full backup là gì?",
+      "options": [
+        "A. Sao lưu bảng",
+        "B. Sao lưu một phần",
+        "C. Sao lưu toàn bộ CSDL",
+        "D. Sao lưu chỉ dữ liệu thay đổi"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 5,
+      "question": "Differential backup là gì?",
+      "options": [
+        "A. Sao lưu mọi thứ",
+        "B. Sao lưu dữ liệu thay đổi kể từ lần backup đầy đủ gần nhất",
+        "C. Xóa bản backup cũ",
+        "D. Backup theo ngày"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 6,
+      "question": "Log backup dùng để?",
+      "options": [
+        "A. Sao lưu cấu trúc bảng",
+        "B. Sao lưu dữ liệu người dùng",
+        "C. Sao lưu file log thay đổi dữ liệu",
+        "D. Sao lưu hệ điều hành"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 7,
+      "question": "Để thực hiện backup theo lịch, bạn nên sử dụng gì?",
+      "options": [
+        "A. Job trong SQL Server Agent",
+        "B. Trigger",
+        "C. Stored Procedure",
+        "D. View"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 8,
+      "question": "File sao lưu thường có phần mở rộng là?",
+      "options": [
+        "A. .sql",
+        "B. .mdf",
+        "C. .log",
+        "D. .bak"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 9,
+      "question": "Khi backup không thành công, ta nên?",
+      "options": [
+        "A. Xóa toàn bộ dữ liệu",
+        "B. Thử lại và kiểm tra quyền truy cập",
+        "C. Tạo bảng mới",
+        "D. Khởi động lại Windows"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 10,
+      "question": "Lệnh kiểm tra tính toàn vẹn của bản backup là?",
+      "options": [
+        "A. VERIFYONLY",
+        "B. CHECKSUM",
+        "C. VALIDATE",
+        "D. INTEGRITY CHECK"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 11,
+      "question": "Restore WITH RECOVERY nghĩa là?",
+      "options": [
+        "A. Tạm dừng phục hồi",
+        "B. Phục hồi xong và cho phép sử dụng",
+        "C. Phục hồi nhưng không thể dùng",
+        "D. Sao lưu lại dữ liệu"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 12,
+      "question": "Restore WITH NORECOVERY dùng khi?",
+      "options": [
+        "A. Phục hồi xong và sẵn sàng dùng",
+        "B. Tiếp tục phục hồi thêm bản backup khác",
+        "C. Không phục hồi",
+        "D. Tạo mới CSDL"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 13,
+      "question": "Để phục hồi từng phần backup (từng tệp .bak) theo thứ tự ta dùng?",
+      "options": [
+        "A. FULL -> DIFFERENTIAL -> LOG",
+        "B. LOG -> FULL -> DIFFERENTIAL",
+        "C. DIFFERENTIAL -> FULL -> LOG",
+        "D. FULL -> LOG -> DIFFERENTIAL"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 14,
+      "question": "Việc kiểm tra lỗi trước khi backup giúp?",
+      "options": [
+        "A. Tăng kích thước tệp",
+        "B. Tăng tốc độ sao lưu",
+        "C. Phát hiện sớm lỗi và ngăn dữ liệu sai",
+        "D. Không có tác dụng"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 15,
+      "question": "Tùy chọn INIT trong BACKUP DATABASE dùng để?",
+      "options": [
+        "A. Ghi đè lên file backup cũ",
+        "B. Bảo vệ tệp",
+        "C. Giảm tốc độ backup",
+        "D. Tăng log backup"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 16,
+      "question": "Tùy chọn NOINIT trong BACKUP DATABASE có nghĩa là?",
+      "options": [
+        "A. Ghi đè bản cũ",
+        "B. Tạo bản sao lưu mới vào file đã có (ghi nối tiếp)",
+        "C. Xóa file log",
+        "D. Tạo trigger"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 17,
+      "question": "Tùy chọn COMPRESSION trong BACKUP giúp?",
+      "options": [
+        "A. Làm file nhỏ hơn",
+        "B. Tăng log lỗi",
+        "C. Ghi log thêm",
+        "D. Xóa dữ liệu không dùng"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 18,
+      "question": "Trước khi phục hồi, cần làm gì với CSDL đang sử dụng?",
+      "options": [
+        "A. Tăng quyền admin",
+        "B. Đưa về chế độ SINGLE_USER hoặc OFFLINE",
+        "C. Khóa bảng chính",
+        "D. Gán trigger"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 19,
+      "question": "Phân biệt full backup và differential backup là?",
+      "options": [
+        "A. Full backup chỉ sao lưu bảng khóa chính",
+        "B. Differential backup sao lưu dữ liệu thay đổi kể từ bản full gần nhất",
+        "C. Full backup bỏ qua dữ liệu tạm",
+        "D. Differential backup nhanh hơn vì luôn backup toàn bộ"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 20,
+      "question": "Lưu bản backup ở đâu là an toàn nhất?",
+      "options": [
+        "A. Cùng thư mục với CSDL",
+        "B. Máy tính cá nhân",
+        "C. Ổ đĩa ngoài hoặc server riêng biệt",
+        "D. Thư mục tạm thời"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 21,
+      "question": "Chính sách backup tốt nhất là?",
+      "options": [
+        "A. Backup mỗi năm một lần",
+        "B. Không cần backup nếu hệ thống ổn định",
+        "C. Backup định kỳ, lưu trữ nhiều bản ở nơi khác nhau",
+        "D. Chỉ backup khi cần khôi phục"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 22,
+      "question": "Sau khi phục hồi thành công, bước tiếp theo nên làm là?",
+      "options": [
+        "A. Xóa file backup",
+        "B. Khởi động lại hệ điều hành",
+        "C. Kiểm tra tính toàn vẹn và cho phép truy cập",
+        "D. Nén dữ liệu"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 23,
+      "question": "BACKUP LOG yêu cầu điều kiện nào?",
+      "options": [
+        "A. Chế độ recovery FULL hoặc BULK_LOGGED",
+        "B. Chế độ recovery SIMPLE",
+        "C. Không yêu cầu gì",
+        "D. Bắt buộc dùng với differential backup"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 24,
+      "question": "Khi CSDL dùng chế độ SIMPLE recovery, có thể log backup không?",
+      "options": [
+        "A. Có",
+        "B. Không",
+        "C. Chỉ khi dùng SQL Server Agent",
+        "D. Tùy phiên bản"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 25,
+      "question": "Lệnh BACKUP DATABASE có thể thực thi ở đâu?",
+      "options": [
+        "A. Command Prompt",
+        "B. SQL Server Management Studio (SSMS)",
+        "C. Notepad",
+        "D. Visual Studio Code"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 26,
+      "question": "Phục hồi một database lớn cần gì?",
+      "options": [
+        "A. Cấu hình mạng mạnh",
+        "B. Phân vùng dữ liệu nhỏ",
+        "C. Không thao tác khác trong lúc restore",
+        "D. Giao diện đồ họa"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 27,
+      "question": "Sự khác biệt giữa RESTORE DATABASE và RESTORE LOG là?",
+      "options": [
+        "A. Một phục hồi dữ liệu, một phục hồi định dạng",
+        "B. RESTORE DATABASE khôi phục toàn bộ, RESTORE LOG phục hồi thay đổi từ log backup",
+        "C. RESTORE LOG dùng để xóa dữ liệu lỗi",
+        "D. Cả hai đều như nhau"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 28,
+      "question": "Lệnh kiểm tra danh sách các bản backup?",
+      "options": [
+        "A. SELECT * FROM sys.backup_files",
+        "B. RESTORE FILELISTONLY",
+        "C. LIST BACKUPS",
+        "D. GET BACKUP STATUS"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 29,
+      "question": "Khi file backup bị hỏng, bạn nên?",
+      "options": [
+        "A. Bỏ qua và khôi phục bằng lệnh khác",
+        "B. Tạo lại từ dữ liệu gốc nếu có thể",
+        "C. Tiếp tục phục hồi bản kế tiếp",
+        "D. Ghi đè file backup khác"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 30,
+      "question": "Khi restore kèm MOVE option dùng để?",
+      "options": [
+        "A. Thay đổi server",
+        "B. Di chuyển file MDF và LDF tới vị trí mới",
+        "C. Tăng tốc độ sao lưu",
+        "D. Tạo cơ sở dữ liệu mới"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 31,
+      "question": "Bản sao lưu tốt nhất để phục hồi nhanh là?",
+      "options": [
+        "A. Log backup",
+        "B. Differential backup",
+        "C. Full backup gần nhất",
+        "D. File TempDB"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 32,
+      "question": "Với chế độ recovery FULL, bạn cần?",
+      "options": [
+        "A. Không cần log backup",
+        "B. Thường xuyên backup log",
+        "C. Backup luôn ở chế độ SIMPLE",
+        "D. Không dùng differential"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 33,
+      "question": "Dữ liệu phục hồi xong nhưng không mở được CSDL, lý do có thể là?",
+      "options": [
+        "A. Thiếu quyền",
+        "B. File log bị lỗi",
+        "C. Chưa restore FULL và RECOVERY đúng cách",
+        "D. File .bak sai tên"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 34,
+      "question": "Khi cần phục hồi đúng thời điểm, ta dùng?",
+      "options": [
+        "A. Restore by file name",
+        "B. STOPAT trong RESTORE LOG",
+        "C. DELETE FILE",
+        "D. CHECK BACKUP TIME"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 35,
+      "question": "Differential backup cần thực hiện lại khi?",
+      "options": [
+        "A. Có backup log",
+        "B. Có backup full mới",
+        "C. File .bak bị lỗi",
+        "D. Dữ liệu không thay đổi"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 36,
+      "question": "Khi backup tốn quá nhiều dung lượng, bạn nên?",
+      "options": [
+        "A. Nén dữ liệu hoặc chia nhỏ file backup",
+        "B. Xóa file MDF",
+        "C. Sử dụng rollback",
+        "D. Ngừng backup"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 37,
+      "question": "Kiểm tra dung lượng file backup bằng?",
+      "options": [
+        "A. Task Manager",
+        "B. SSMS -> Properties",
+        "C. File Explorer",
+        "D. RESTORE FILELISTONLY"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 38,
+      "question": "Một file log đầy gây hậu quả gì?",
+      "options": [
+        "A. Giảm tốc độ giao diện",
+        "B. Không thể ghi thêm dữ liệu mới",
+        "C. Làm sai lệnh SELECT",
+        "D. Không ảnh hưởng gì"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 39,
+      "question": "Lệnh SHRINKFILE trong SQL Server dùng để?",
+      "options": [
+        "A. Xóa bảng",
+        "B. Nén bảng",
+        "C. Giảm dung lượng file dữ liệu hoặc log",
+        "D. Sao lưu nhanh"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 40,
+      "question": "Sự cố mất file log khi recovery gây hậu quả gì?",
+      "options": [
+        "A. CSDL vẫn dùng bình thường",
+        "B. Không phục hồi được log backup",
+        "C. Có thể mở nhưng không insert",
+        "D. Chỉ cần restart lại SQL Server"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 41,
+      "question": "Tại sao nên lưu backup ra ổ đĩa khác ổ hệ thống?",
+      "options": [
+        "A. Để dễ tìm kiếm",
+        "B. Tăng tốc backup",
+        "C. Phòng trường hợp ổ hệ thống bị hỏng",
+        "D. Tự động phân quyền"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 42,
+      "question": "Khi backup bị lỗi do thiếu quyền, nên?",
+      "options": [
+        "A. Thử backup lại bằng quyền sa",
+        "B. Xóa login người dùng",
+        "C. Thay file backup",
+        "D. Tạo lại trigger"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 43,
+      "question": "Chế độ AUTO CLOSE trong SQL Server nên để?",
+      "options": [
+        "A. ON",
+        "B. OFF",
+        "C. Không quan trọng",
+        "D. AUTO"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 44,
+      "question": "Có nên backup TempDB không?",
+      "options": [
+        "A. Có vì nó chứa dữ liệu quan trọng",
+        "B. Không vì nó được tạo mới mỗi lần khởi động",
+        "C. Có khi dùng stored procedure",
+        "D. Chỉ với file .mdf"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 45,
+      "question": "Backup encryption (mã hóa bản sao lưu) dùng để?",
+      "options": [
+        "A. Làm nhẹ file",
+        "B. Bảo mật dữ liệu khi lưu trữ hoặc truyền",
+        "C. Giảm thời gian backup",
+        "D. Tăng quyền user"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 46,
+      "question": "Có thể lên lịch backup tự động bằng?",
+      "options": [
+        "A. SQL Server Agent",
+        "B. Query Editor",
+        "C. Profiler",
+        "D. Task Scheduler"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 47,
+      "question": "Tệp .trn là loại file gì?",
+      "options": [
+        "A. Log backup",
+        "B. Data file",
+        "C. TempDB",
+        "D. Config file"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 48,
+      "question": "Backup log có thể giúp?",
+      "options": [
+        "A. Tăng tốc SELECT",
+        "B. Khôi phục đến điểm chính xác",
+        "C. Phân mảnh bảng",
+        "D. Tạo trigger"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 49,
+      "question": "Khi restore bị lỗi vì file đang dùng, cần?",
+      "options": [
+        "A. Đổi tên file .bak",
+        "B. Ngắt kết nối người dùng khỏi CSDL hoặc chuyển về SINGLE_USER",
+        "C. Mở thêm cửa sổ SSMS",
+        "D. Dùng file log mới"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 50,
+      "question": "Khi file dữ liệu bị lỗi nhưng còn backup, bạn nên?",
+      "options": [
+        "A. Xóa dữ liệu và bắt đầu lại",
+        "B. Restore từ bản backup gần nhất",
+        "C. Tạo CSDL mới",
+        "D. Dùng SELECT để sửa lỗi"
+      ],
+      "correctAnswer": 1
+    }
+  ]
+}

@@ -1,0 +1,558 @@
+{
+  "chapter": 4,
+  "title": "Trắc nghiệm ôn tập Chương 4 – Quản lý truy xuất đồng thời, khóa, deadlock",
+  "description": "Bài trắc nghiệm về quản lý truy xuất đồng thời, khóa và deadlock trong SQL Server",
+  "timeLimit": 30,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Khóa (lock) trong cơ sở dữ liệu nhằm mục đích gì?",
+      "options": [
+        "A. Tăng tốc độ xử lý dữ liệu",
+        "B. Ngăn xung đột truy cập dữ liệu đồng thời",
+        "C. Giảm dung lượng lưu trữ",
+        "D. Tự động sao lưu dữ liệu"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 2,
+      "question": "Tình huống nào xảy ra khi hai giao dịch giữ tài nguyên và chờ nhau giải phóng?",
+      "options": [
+        "A. Phân mảnh",
+        "B. Deadlock",
+        "C. Dirty Read",
+        "D. Lost Update"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 3,
+      "question": "Giao dịch là gì?",
+      "options": [
+        "A. Một phiên làm việc trên hệ điều hành",
+        "B. Một lệnh SQL",
+        "C. Một chuỗi thao tác được thực hiện như đơn vị logic",
+        "D. Một truy vấn từ xa"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 4,
+      "question": "Tính chất nào sau đây KHÔNG thuộc ACID?",
+      "options": [
+        "A. Atomicity",
+        "B. Consistency",
+        "C. Integration",
+        "D. Durability"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 5,
+      "question": "Isolation đảm bảo điều gì?",
+      "options": [
+        "A. Dữ liệu luôn chính xác",
+        "B. Giao dịch không bị ảnh hưởng bởi giao dịch khác",
+        "C. Giao dịch chạy đồng thời nhanh hơn",
+        "D. Không cần rollback"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 6,
+      "question": "Dirty read xảy ra khi?",
+      "options": [
+        "A. Giao dịch đọc dữ liệu chưa commit từ giao dịch khác",
+        "B. Không có giao dịch nào xảy ra",
+        "C. Dữ liệu bị lỗi định dạng",
+        "D. Giao dịch bị rollback"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 7,
+      "question": "Lost update là hiện tượng gì?",
+      "options": [
+        "A. Cập nhật dữ liệu trùng lặp",
+        "B. Giao dịch bị mất kết nối",
+        "C. Một bản cập nhật bị ghi đè bởi bản cập nhật khác",
+        "D. Tạo khóa chính trùng"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 8,
+      "question": "Phantom read là gì?",
+      "options": [
+        "A. Đọc dữ liệu bị xóa",
+        "B. Dữ liệu thay đổi trong cùng một truy vấn",
+        "C. Giao dịch đọc thấy dữ liệu mới trong mỗi lần truy vấn lặp lại",
+        "D. Lỗi kết nối đến database"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 9,
+      "question": "Read committed là mức cô lập nào?",
+      "options": [
+        "A. Thấp nhất",
+        "B. Cho phép dirty read",
+        "C. Không cho phép dirty read nhưng có phantom",
+        "D. Chỉ cho phép đọc bảng"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 10,
+      "question": "SERIALIZABLE là mức cô lập?",
+      "options": [
+        "A. Thấp nhất",
+        "B. Mức cao nhất – không dirty/lost/phantom read",
+        "C. Cho phép dirty read",
+        "D. Không thể thực hiện UPDATE"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 11,
+      "question": "Câu lệnh SET TRANSACTION ISOLATION LEVEL dùng để?",
+      "options": [
+        "A. Tạo transaction mới",
+        "B. Định nghĩa mức cô lập giao dịch",
+        "C. Tạo khóa ngoại",
+        "D. Xóa bảng tạm"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 12,
+      "question": "Lệnh BEGIN TRAN bắt đầu?",
+      "options": [
+        "A. Tạo bảng",
+        "B. Một thủ tục",
+        "C. Giao dịch mới",
+        "D. Trigger"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 13,
+      "question": "COMMIT TRAN dùng để?",
+      "options": [
+        "A. Hoàn tất giao dịch và lưu thay đổi",
+        "B. Hủy bỏ giao dịch",
+        "C. Xóa dữ liệu tạm",
+        "D. Gọi hàm"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 14,
+      "question": "ROLLBACK TRAN dùng để?",
+      "options": [
+        "A. Ghi log",
+        "B. Khôi phục dữ liệu về trước giao dịch",
+        "C. Tăng tốc truy vấn",
+        "D. Kết thúc thủ tục"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 15,
+      "question": "Tại sao cần rollback khi deadlock?",
+      "options": [
+        "A. Để xóa bảng tạm",
+        "B. Để khôi phục dữ liệu toàn vẹn",
+        "C. Để tránh truy vấn sai bảng",
+        "D. Để tối ưu hóa CPU"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 16,
+      "question": "Hệ quản trị CSDL phát hiện deadlock bằng cách nào?",
+      "options": [
+        "A. Random",
+        "B. Theo chu kỳ truy vấn",
+        "C. Thuật toán phát hiện vòng lặp trong đồ thị khóa",
+        "D. Mã hóa truy vấn"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 17,
+      "question": "Lock escalation là gì?",
+      "options": [
+        "A. Tăng cấp độ khóa từ dòng lên bảng",
+        "B. Xóa tất cả khóa",
+        "C. Giảm mức độ khóa",
+        "D. Chia nhỏ bảng"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 18,
+      "question": "Khóa chia sẻ (shared lock) dùng khi?",
+      "options": [
+        "A. Đọc dữ liệu",
+        "B. Ghi dữ liệu",
+        "C. Xóa bảng",
+        "D. Tạo bảng"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 19,
+      "question": "Khóa độc quyền (exclusive lock) dùng khi?",
+      "options": [
+        "A. Đọc dữ liệu",
+        "B. Không dùng trong SQL",
+        "C. Ghi dữ liệu",
+        "D. Nhóm dữ liệu"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 20,
+      "question": "Mức khóa thấp nhất là?",
+      "options": [
+        "A. Cơ sở dữ liệu",
+        "B. Bảng",
+        "C. Trang",
+        "D. Bản ghi (row)"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 21,
+      "question": "Một giao dịch chỉ đọc dữ liệu và không thay đổi nội dung được gọi là gì?",
+      "options": [
+        "A. Read-only transaction",
+        "B. Write transaction",
+        "C. Active transaction",
+        "D. Temporary transaction"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 22,
+      "question": "Giao dịch nào được thực hiện toàn bộ hoặc không thực hiện gì cả?",
+      "options": [
+        "A. Một phần",
+        "B. Tuần tự",
+        "C. Tức thời",
+        "D. Giao dịch nguyên tử"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 23,
+      "question": "Mức độ cách ly nào có hiệu suất cao nhất nhưng an toàn thấp nhất?",
+      "options": [
+        "A. SERIALIZABLE",
+        "B. READ UNCOMMITTED",
+        "C. READ COMMITTED",
+        "D. REPEATABLE READ"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 24,
+      "question": "Một giao dịch đang hoạt động nhưng không hoàn thành được gọi là?",
+      "options": [
+        "A. Giao dịch xác nhận",
+        "B. Giao dịch lỗi",
+        "C. Giao dịch chưa cam kết",
+        "D. Giao dịch tạm thời"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 25,
+      "question": "Câu nào KHÔNG đúng về ACID?",
+      "options": [
+        "A. Giao dịch phải không thể chia nhỏ",
+        "B. Giao dịch không cần đảm bảo tính nhất quán",
+        "C. Giao dịch được duy trì tính bền vững",
+        "D. Giao dịch độc lập với các giao dịch khác"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 26,
+      "question": "Một giao dịch bị rollback khi nào?",
+      "options": [
+        "A. Khi hệ thống yêu cầu",
+        "B. Khi commit xong",
+        "C. Khi xảy ra lỗi",
+        "D. Khi ghi dữ liệu thành công"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 27,
+      "question": "Isolation level nào đảm bảo không xảy ra phantom read?",
+      "options": [
+        "A. READ COMMITTED",
+        "B. REPEATABLE READ",
+        "C. READ UNCOMMITTED",
+        "D. SERIALIZABLE"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 28,
+      "question": "Shared lock cho phép thao tác nào?",
+      "options": [
+        "A. Chỉ ghi",
+        "B. Ghi và xóa",
+        "C. Đọc dữ liệu",
+        "D. Không thao tác gì"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 29,
+      "question": "Câu nào đúng khi nói về DEADLOCK?",
+      "options": [
+        "A. Có thể tránh hoàn toàn bằng khóa bảng",
+        "B. Không cần quan tâm trong thực tế",
+        "C. Là vấn đề chỉ xảy ra trong hệ phân tán",
+        "D. Là trạng thái hai giao dịch chờ nhau giải phóng tài nguyên"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 30,
+      "question": "Giao dịch nên sử dụng COMMIT ở thời điểm nào?",
+      "options": [
+        "A. Khi có nhiều người dùng",
+        "B. Ngay sau mỗi dòng INSERT",
+        "C. Khi đảm bảo mọi thao tác trong giao dịch thành công",
+        "D. Trước khi tạo bảng"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 31,
+      "question": "Blocking là gì?",
+      "options": [
+        "A. Xóa bảng đang bị khóa",
+        "B. Khi một giao dịch chờ giao dịch khác giải phóng tài nguyên",
+        "C. Tự động rollback",
+        "D. Khi bảng bị xóa"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 32,
+      "question": "Đâu là cách hiệu quả để tránh deadlock?",
+      "options": [
+        "A. Dùng SELECT thay vì UPDATE",
+        "B. Khóa tất cả bảng trước khi thao tác",
+        "C. Truy cập tài nguyên theo cùng thứ tự",
+        "D. Tăng tốc độ CPU"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 33,
+      "question": "Tác vụ nào sau đây cần Exclusive Lock?",
+      "options": [
+        "A. Xem bảng",
+        "B. SELECT DISTINCT",
+        "C. UPDATE",
+        "D. WHERE IN"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 34,
+      "question": "Một giao dịch thực hiện nhiều hành động, nếu một hành động thất bại thì?",
+      "options": [
+        "A. Các hành động còn lại vẫn được lưu",
+        "B. Toàn bộ giao dịch bị rollback",
+        "C. Chỉ rollback hành động lỗi",
+        "D. Đóng kết nối"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 35,
+      "question": "Trong SQL Server, cấp khóa cao nhất là?",
+      "options": [
+        "A. Bảng",
+        "B. Hệ quản trị",
+        "C. Cơ sở dữ liệu",
+        "D. Row"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 36,
+      "question": "Giao dịch bị treo do?",
+      "options": [
+        "A. CPU yếu",
+        "B. Cập nhật sai bảng",
+        "C. Tài nguyên bị khóa bởi giao dịch khác",
+        "D. Giao diện lỗi"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 37,
+      "question": "Câu lệnh SET LOCK_TIMEOUT dùng để?",
+      "options": [
+        "A. Chỉ định thời gian chờ khóa",
+        "B. Tăng tốc truy vấn",
+        "C. Thay đổi kiểu khóa",
+        "D. Gán giá trị cho biến"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 38,
+      "question": "Deadlock thường do lỗi nào sau đây?",
+      "options": [
+        "A. Truy cập tài nguyên không đồng nhất giữa các giao dịch",
+        "B. Lỗi phần cứng",
+        "C. Lỗi nhập dữ liệu",
+        "D. Lỗi chính tả câu lệnh"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 39,
+      "question": "Tại sao cần mức cô lập SERIALIZABLE?",
+      "options": [
+        "A. Để giảm hiệu suất hệ thống",
+        "B. Đảm bảo toàn vẹn dữ liệu tối đa",
+        "C. Để khóa hệ thống",
+        "D. Chỉ dùng cho backup"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 40,
+      "question": "Biện pháp nào sau đây giúp giảm deadlock?",
+      "options": [
+        "A. Tăng RAM",
+        "B. Sử dụng truy vấn đơn giản hơn",
+        "C. Đổi tên bảng",
+        "D. Dùng cấu trúc lặp"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 41,
+      "question": "Giao dịch hoàn tất sẽ ở trạng thái?",
+      "options": [
+        "A. Đang xử lý",
+        "B. Bị treo",
+        "C. Committed",
+        "D. Rollback"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 42,
+      "question": "Trường hợp nào dưới đây KHÔNG gây ra deadlock?",
+      "options": [
+        "A. Hai giao dịch ghi cùng bảng khác nhau",
+        "B. Hai giao dịch ghi cùng bảng",
+        "C. Hai giao dịch cập nhật và chờ nhau",
+        "D. Hai giao dịch đều khóa tài nguyên và chờ nhau"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 43,
+      "question": "Sự khác nhau giữa blocking và deadlock?",
+      "options": [
+        "A. Blocking là vĩnh viễn, deadlock là tạm thời",
+        "B. Blocking là tạm thời, deadlock là vòng lặp vô hạn",
+        "C. Blocking không xảy ra trên SQL Server",
+        "D. Deadlock luôn tự phục hồi"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 44,
+      "question": "Transaction log lưu gì?",
+      "options": [
+        "A. Thông tin về cấu trúc bảng",
+        "B. Lịch sử thay đổi dữ liệu để rollback/redo",
+        "C. Lịch sử sao lưu",
+        "D. Người dùng đăng nhập"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 45,
+      "question": "Trong SQL Server, deadlock được xử lý như thế nào?",
+      "options": [
+        "A. Tự động rollback một giao dịch",
+        "B. Dừng hệ thống",
+        "C. Xóa bảng đang khóa",
+        "D. Thông báo lỗi và thoát"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 46,
+      "question": "Từ khóa nào bắt đầu giao dịch rõ ràng trong T-SQL?",
+      "options": [
+        "A. BEGIN TRANSACTION",
+        "B. START",
+        "C. OPEN",
+        "D. EXEC TRAN"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 47,
+      "question": "Khóa nào cho phép nhiều người đọc nhưng không ai ghi?",
+      "options": [
+        "A. Exclusive Lock",
+        "B. Shared Lock",
+        "C. Intent Lock",
+        "D. Deadlock Lock"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 48,
+      "question": "Với giao dịch cần cập nhật nhiều bảng, ta nên?",
+      "options": [
+        "A. COMMIT sau mỗi bảng",
+        "B. COMMIT một lần cuối sau khi xong tất cả",
+        "C. Rollback mỗi bảng",
+        "D. Dùng các lệnh DELETE"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 49,
+      "question": "Câu nào đúng về rollback?",
+      "options": [
+        "A. Rollback hoàn tác tất cả thao tác trong giao dịch",
+        "B. Rollback chỉ hoàn tác thao tác cuối",
+        "C. Rollback làm tăng tốc truy vấn",
+        "D. Rollback xóa cả bảng"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 50,
+      "question": "Mức khóa cao nhất trong SQL Server là?",
+      "options": [
+        "A. Trang",
+        "B. Row",
+        "C. Bảng",
+        "D. Cơ sở dữ liệu"
+      ],
+      "correctAnswer": 3
+    }
+  ]
+}

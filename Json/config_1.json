@@ -1,0 +1,558 @@
+{
+  "chapter": 1,
+  "title": "Giới thiệu về Hệ quản trị CSDL",
+  "description": "Bài trắc nghiệm về Hệ quản trị CSDL",
+  "timeLimit": 30,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Câu 1: Dữ liệu trong HQTCSDL được tổ chức dưới dạng?",
+      "options": [
+        "A. Dạng phi cấu trúc",
+        "B. File ảnh",
+        "C. Các bảng (tables)",
+        "D. Mảng số"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 2,
+      "question": "Câu 2: Vai trò nào không liên quan đến hệ cơ sở dữ liệu?",
+      "options": [
+        "A. DBA",
+        "B. Database Designer",
+        "C. Người dùng cuối",
+        "D. Thiết kế đồ họa"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 3,
+      "question": "Câu 3: Câu nào sau đây là đúng về mô hình ER?",
+      "options": [
+        "A. Dùng để xây dựng giao diện web",
+        "B. Mô tả cấu trúc vật lý của dữ liệu",
+        "C. Mô hình hóa thực thể và mối quan hệ",
+        "D. Chỉ dùng cho hệ CSDL phân tán"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 4,
+      "question": "Câu 4: Dữ liệu trong HQTCSDL được tổ chức dưới dạng?",
+      "options": [
+        "A. Dạng phi cấu trúc",
+        "B. File ảnh",
+        "C. Các bảng (tables)",
+        "D. Mảng số"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 5,
+      "question": "Câu 5: Vai trò nào không liên quan đến hệ cơ sở dữ liệu?",
+      "options": [
+        "A. DBA",
+        "B. Database Designer",
+        "C. Người dùng cuối",
+        "D. Thiết kế đồ họa"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 6,
+      "question": "Câu 6: Câu nào sau đây là đúng về mô hình ER?",
+      "options": [
+        "A. Dùng để xây dựng giao diện web",
+        "B. Mô tả cấu trúc vật lý của dữ liệu",
+        "C. Mô hình hóa thực thể và mối quan hệ",
+        "D. Chỉ dùng cho hệ CSDL phân tán"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 7,
+      "question": "Câu 7: Dữ liệu trong HQTCSDL được tổ chức dưới dạng?",
+      "options": [
+        "A. Dạng phi cấu trúc",
+        "B. File ảnh",
+        "C. Các bảng (tables)",
+        "D. Mảng số"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 8,
+      "question": "Câu 8: Vai trò nào không liên quan đến hệ cơ sở dữ liệu?",
+      "options": [
+        "A. DBA",
+        "B. Database Designer",
+        "C. Người dùng cuối",
+        "D. Thiết kế đồ họa"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 9,
+      "question": "Câu 9: Câu nào sau đây là đúng về mô hình ER?",
+      "options": [
+        "A. Dùng để xây dựng giao diện web",
+        "B. Mô tả cấu trúc vật lý của dữ liệu",
+        "C. Mô hình hóa thực thể và mối quan hệ",
+        "D. Chỉ dùng cho hệ CSDL phân tán"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 10,
+      "question": "Câu 10: Dữ liệu trong HQTCSDL được tổ chức dưới dạng?",
+      "options": [
+        "A. Dạng phi cấu trúc",
+        "B. File ảnh",
+        "C. Các bảng (tables)",
+        "D. Mảng số"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 11,
+      "question": "Câu 11: Vai trò nào không liên quan đến hệ cơ sở dữ liệu?",
+      "options": [
+        "A. DBA",
+        "B. Database Designer",
+        "C. Người dùng cuối",
+        "D. Thiết kế đồ họa"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 12,
+      "question": "Câu 12: Câu nào sau đây là đúng về mô hình ER?",
+      "options": [
+        "A. Dùng để xây dựng giao diện web",
+        "B. Mô tả cấu trúc vật lý của dữ liệu",
+        "C. Mô hình hóa thực thể và mối quan hệ",
+        "D. Chỉ dùng cho hệ CSDL phân tán"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 13,
+      "question": "Câu 13: Dữ liệu trong HQTCSDL được tổ chức dưới dạng?",
+      "options": [
+        "A. Dạng phi cấu trúc",
+        "B. File ảnh",
+        "C. Các bảng (tables)",
+        "D. Mảng số"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 14,
+      "question": "Câu 14: Vai trò nào không liên quan đến hệ cơ sở dữ liệu?",
+      "options": [
+        "A. DBA",
+        "B. Database Designer",
+        "C. Người dùng cuối",
+        "D. Thiết kế đồ họa"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 15,
+      "question": "Câu 15: Câu nào sau đây là đúng về mô hình ER?",
+      "options": [
+        "A. Dùng để xây dựng giao diện web",
+        "B. Mô tả cấu trúc vật lý của dữ liệu",
+        "C. Mô hình hóa thực thể và mối quan hệ",
+        "D. Chỉ dùng cho hệ CSDL phân tán"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 16,
+      "question": "Câu 16: Dữ liệu trong HQTCSDL được tổ chức dưới dạng?",
+      "options": [
+        "A. Dạng phi cấu trúc",
+        "B. File ảnh",
+        "C. Các bảng (tables)",
+        "D. Mảng số"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 17,
+      "question": "Câu 17: Vai trò nào không liên quan đến hệ cơ sở dữ liệu?",
+      "options": [
+        "A. DBA",
+        "B. Database Designer",
+        "C. Người dùng cuối",
+        "D. Thiết kế đồ họa"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 18,
+      "question": "Câu 18: Câu nào sau đây là đúng về mô hình ER?",
+      "options": [
+        "A. Dùng để xây dựng giao diện web",
+        "B. Mô tả cấu trúc vật lý của dữ liệu",
+        "C. Mô hình hóa thực thể và mối quan hệ",
+        "D. Chỉ dùng cho hệ CSDL phân tán"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 19,
+      "question": "Câu 19: Dữ liệu trong HQTCSDL được tổ chức dưới dạng?",
+      "options": [
+        "A. Dạng phi cấu trúc",
+        "B. File ảnh",
+        "C. Các bảng (tables)",
+        "D. Mảng số"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 20,
+      "question": "Câu 20: Vai trò nào không liên quan đến hệ cơ sở dữ liệu?",
+      "options": [
+        "A. DBA",
+        "B. Database Designer",
+        "C. Người dùng cuối",
+        "D. Thiết kế đồ họa"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 21,
+      "question": "Câu 21: Câu nào sau đây là đúng về mô hình ER?",
+      "options": [
+        "A. Dùng để xây dựng giao diện web",
+        "B. Mô tả cấu trúc vật lý của dữ liệu",
+        "C. Mô hình hóa thực thể và mối quan hệ",
+        "D. Chỉ dùng cho hệ CSDL phân tán"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 22,
+      "question": "Câu 22: Dữ liệu trong HQTCSDL được tổ chức dưới dạng?",
+      "options": [
+        "A. Dạng phi cấu trúc",
+        "B. File ảnh",
+        "C. Các bảng (tables)",
+        "D. Mảng số"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 23,
+      "question": "Câu 23: Vai trò nào không liên quan đến hệ cơ sở dữ liệu?",
+      "options": [
+        "A. DBA",
+        "B. Database Designer",
+        "C. Người dùng cuối",
+        "D. Thiết kế đồ họa"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 24,
+      "question": "Câu 24: Câu nào sau đây là đúng về mô hình ER?",
+      "options": [
+        "A. Dùng để xây dựng giao diện web",
+        "B. Mô tả cấu trúc vật lý của dữ liệu",
+        "C. Mô hình hóa thực thể và mối quan hệ",
+        "D. Chỉ dùng cho hệ CSDL phân tán"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 25,
+      "question": "Câu 25: Dữ liệu trong HQTCSDL được tổ chức dưới dạng?",
+      "options": [
+        "A. Dạng phi cấu trúc",
+        "B. File ảnh",
+        "C. Các bảng (tables)",
+        "D. Mảng số"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 26,
+      "question": "Câu 26: Vai trò nào không liên quan đến hệ cơ sở dữ liệu?",
+      "options": [
+        "A. DBA",
+        "B. Database Designer",
+        "C. Người dùng cuối",
+        "D. Thiết kế đồ họa"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 27,
+      "question": "Câu 27: Câu nào sau đây là đúng về mô hình ER?",
+      "options": [
+        "A. Dùng để xây dựng giao diện web",
+        "B. Mô tả cấu trúc vật lý của dữ liệu",
+        "C. Mô hình hóa thực thể và mối quan hệ",
+        "D. Chỉ dùng cho hệ CSDL phân tán"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 28,
+      "question": "Câu 28: Dữ liệu trong HQTCSDL được tổ chức dưới dạng?",
+      "options": [
+        "A. Dạng phi cấu trúc",
+        "B. File ảnh",
+        "C. Các bảng (tables)",
+        "D. Mảng số"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 29,
+      "question": "Câu 29: Vai trò nào không liên quan đến hệ cơ sở dữ liệu?",
+      "options": [
+        "A. DBA",
+        "B. Database Designer",
+        "C. Người dùng cuối",
+        "D. Thiết kế đồ họa"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 30,
+      "question": "Câu 30: Câu nào sau đây là đúng về mô hình ER?",
+      "options": [
+        "A. Dùng để xây dựng giao diện web",
+        "B. Mô tả cấu trúc vật lý của dữ liệu",
+        "C. Mô hình hóa thực thể và mối quan hệ",
+        "D. Chỉ dùng cho hệ CSDL phân tán"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 31,
+      "question": "Câu 31: Dữ liệu trong HQTCSDL được tổ chức dưới dạng?",
+      "options": [
+        "A. Dạng phi cấu trúc",
+        "B. File ảnh",
+        "C. Các bảng (tables)",
+        "D. Mảng số"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 32,
+      "question": "Câu 32: Vai trò nào không liên quan đến hệ cơ sở dữ liệu?",
+      "options": [
+        "A. DBA",
+        "B. Database Designer",
+        "C. Người dùng cuối",
+        "D. Thiết kế đồ họa"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 33,
+      "question": "Câu 33: Câu nào sau đây là đúng về mô hình ER?",
+      "options": [
+        "A. Dùng để xây dựng giao diện web",
+        "B. Mô tả cấu trúc vật lý của dữ liệu",
+        "C. Mô hình hóa thực thể và mối quan hệ",
+        "D. Chỉ dùng cho hệ CSDL phân tán"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 34,
+      "question": "Câu 34: Dữ liệu trong HQTCSDL được tổ chức dưới dạng?",
+      "options": [
+        "A. Dạng phi cấu trúc",
+        "B. File ảnh",
+        "C. Các bảng (tables)",
+        "D. Mảng số"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 35,
+      "question": "Câu 35: Vai trò nào không liên quan đến hệ cơ sở dữ liệu?",
+      "options": [
+        "A. DBA",
+        "B. Database Designer",
+        "C. Người dùng cuối",
+        "D. Thiết kế đồ họa"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 36,
+      "question": "YNCâu 36: Câu nào sau đây là đúng về mô hình ER?",
+      "options": [
+        "A. Dùng để xây dựng giao diện web",
+        "B. Mô tả cấu trúc vật lý của dữ liệu",
+        "C. Mô hình hóa thực thể và mối quan hệ",
+        "D. Chỉ dùng cho hệ CSDL phân tán"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 37,
+      "question": "Câu 37: Dữ liệu trong HQTCSDL được tổ chức dưới dạng?",
+      "options": [
+        "A. Dạng phi cấu trúc",
+        "B. File ảnh",
+        "C. Các bảng (tables)",
+        "D. Mảng số"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 38,
+      "question": "Câu 38: Vai trò nào không liên quan đến hệ cơ sở dữ liệu?",
+      "options": [
+        "A. DBA",
+        "B. Database Designer",
+        "C. Người dùng cuối",
+        "D. Thiết kế đồ họa"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 39,
+      "question": "Câu 39: Câu nào sau đây là đúng về mô hình ER?",
+      "options": [
+        "A. Dùng để xây dựng giao diện web",
+        "B. Mô tả cấu trúc vật lý của dữ liệu",
+        "C. Mô hình hóa thực thể và mối quan hệ",
+        "D. Chỉ dùng cho hệ CSDL phân tán"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 40,
+      "question": "Câu 40: Dữ liệu trong HQTCSDL được tổ chức dưới dạng?",
+      "options": [
+        "A. Dạng phi cấu trúc",
+        "B. File ảnh",
+        "C. Các bảng (tables)",
+        "D. Mảng số"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 41,
+      "question": "Câu 41: Vai trò nào không liên quan đến hệ cơ sở dữ liệu?",
+      "options": [
+        "A. DBA",
+        "B. Database Designer",
+        "C. Người dùng cuối",
+        "D. Thiết kế đồ họa"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 42,
+      "question": "Câu 42: Câu nào sau đây là đúng về mô hình ER?",
+      "options": [
+        "A. Dùng để xây dựng giao diện web",
+        "B. Mô tả cấu trúc vật lý của dữ liệu",
+        "C. Mô hình hóa thực thể và mối quan hệ",
+        "D. Chỉ dùng cho hệ CSDL phân tán"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 43,
+      "question": "Câu 43: Dữ liệu trong HQTCSDL được tổ chức dưới dạng?",
+      "options": [
+        "A. Dạng phi cấu trúc",
+        "B. File ảnh",
+        "C. Các bảng (tables)",
+        "D. Mảng số"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 44,
+      "question": "Câu 44: Vai trò nào không liên quan đến hệ cơ sở dữ liệu?",
+      "options": [
+        "A. DBA",
+        "B. Database Designer",
+        "C. Người dùng cuối",
+        "D. Thiết kế đồ họa"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 45,
+      "question": "Câu 45: Câu nào sau đây là đúng về mô hình ER?",
+      "options": [
+        "A. Dùng để xây dựng giao diện web",
+        "B. Mô tả cấu trúc vật lý của dữ liệu",
+        "C. Mô hình hóa thực thể và mối quan hệ",
+        "D. Chỉ dùng cho hệ CSDL phân tán"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 46,
+      "question": "Câu 46: Dữ liệu trong HQTCSDL được tổ chức dưới dạng?",
+      "options": [
+        "A. Dạng phi cấu trúc",
+        "B. File ảnh",
+        "C. Các bảng (tables)",
+        "D. Mảng số"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 47,
+      "question": "Câu 47: Vai trò nào không liên quan đến hệ cơ sở dữ liệu?",
+      "options": [
+        "A. DBA",
+        "B. Database Designer",
+        "C. Người dùng cuối",
+        "D. Thiết kế đồ họa"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 48,
+      "question": "Câu 48: Câu nào sau đây là đúng về mô hình ER?",
+      "options": [
+        "A. Dùng để xây dựng giao diện web",
+        "B. Mô tả cấu trúc vật lý của dữ liệu",
+        "C. Mô hình hóa thực thể và mối quan hệ",
+        "D. Chỉ dùng cho hệ CSDL phân tán"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 49,
+      "question": "Câu 49: Dữ liệu trong HQTCSDL được tổ chức dưới dạng?",
+      "options": [
+        "A. Dạng phi cấu trúc",
+        "B. File ảnh",
+        "C. Các bảng (tables)",
+        "D. Mảng số"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 50,
+      "question": "Câu 50: Vai trò nào không liên quan đến hệ cơ sở dữ liệu?",
+      "options": [
+        "A. DBA",
+        "B. Database Designer",
+        "C. Người dùng cuối",
+        "D. Thiết kế đồ họa"
+      ],
+      "correctAnswer": 3
+    }
+  ]
+}

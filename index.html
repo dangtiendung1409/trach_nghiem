@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ứng dụng Trắc nghiệm</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+      rel="stylesheet"
+    />
+    <link href="styles.css" rel="stylesheet" />
+  </head>
+  <body>
+    <div class="container-fluid">
+      <!-- Header -->
+      <header class="bg-primary text-white text-center py-4 mb-4">
+        <h1><i class="fas fa-question-circle me-2"></i>Ứng dụng Trắc nghiệm</h1>
+        <p class="mb-0">Fan jack thì mới được làm</p>
+      </header>
+
+      <!-- Main Content -->
+      <div class="row">
+        <!-- File Upload Section -->
+        <div class="col-md-4">
+          <div class="card shadow-sm">
+            <div class="card-header bg-light">
+              <h5 class="mb-0">
+                <i class="fas fa-upload me-2"></i>Tải file JSON
+              </h5>
+            </div>
+            <div class="card-body">
+              <div class="mb-3">
+                <label for="jsonFile" class="form-label"
+                  >Chọn file JSON chứa câu hỏi:</label
+                >
+                <input
+                  type="file"
+                  class="form-control"
+                  id="jsonFile"
+                  accept=".json"
+                />
+              </div>
+              <div id="startButtonsContainer" style="display: none">
+                <button class="btn btn-primary w-100" id="startQuizBtn">
+                  <i class="fas fa-play me-2"></i>Bắt đầu làm bài
+                </button>
+
+                <button
+                  class="btn btn-info text-white w-100 mt-2"
+                  id="startPracticeBtn"
+                >
+                  <i class="fas fa-book-open me-2"></i>Bắt đầu ôn tập
+                </button>
+
+                <button
+                  class="btn btn-outline-secondary w-100 mt-2"
+                  id="loadAnotherFileBtn"
+                >
+                  <i class="fas fa-upload me-2"></i>Tải file khác
+                </button>
+              </div>
+
+              <div class="mb-3 mt-3 d-none" id="topicSelectionContainer">
+                <label for="topicSelect" class="form-label"
+                  >Chọn chủ đề ôn tập:</label
+                >
+                <select class="form-select" id="topicSelect">
+                  <option value="all">Tất cả chủ đề</option>
+                </select>
+              </div>
+
+              <hr />
+
+              <div class="mb-3">
+                <label class="form-label"
+                  >Hoặc chọn bài trắc nghiệm có sẵn:</label
+                >
+                <select class="form-select" id="presetQuizSelect">
+                  <option value="">Chọn bài trắc nghiệm...</option>
+                  <option value="Json/config_1.json">
+                    🗄️ Chương 1: Giới thiệu về Hệ quản trị CSDL (50 câu)
+                  </option>
+                  <option value="Json/config_2.json">
+                    💾 Chương 2: Ngôn ngữ SQL (50 câu)
+                  </option>
+                  <option value="Json/config_3.json">
+                    ⚙️ Chương 3: Lập trình trong SQL Server (50 câu)
+                  </option>
+                  <option value="Json/config_4.json">
+                    🔒 Chương 4: Quản lý truy xuất đồng thời, khóa, deadlock (50
+                    câu)
+                  </option>
+                  <option value="Json/config_5.json">
+                    🛡️ Chương 5: An toàn dữ liệu, sao lưu và phục hồi (50 câu)
+                  </option>
+                  <option value="Json/config_6.json">
+                    ⚡ Chương 6: Tối ưu hóa truy vấn (50 câu)
+                  </option>
+                  <option value="all-chapters">
+                    📚 Tất cả các chương (300 câu)
+                  </option>
+                  <!-- Thêm các file JSON khác vào đây -->
+                </select>
+                <small class="form-text text-muted">
+                  💡 Chọn bài trắc nghiệm để tự động tải và bắt đầu làm bài
+                </small>
+                <button
+                  class="btn btn-outline-primary w-100 mt-2"
+                  id="loadPresetBtn"
+                >
+                  <i class="fas fa-download me-2"></i>Tải bài trắc nghiệm
+                </button>
+              </div>
+
+              <div id="quizInfo" class="alert alert-info d-none">
+                <h6>Thông tin bài trắc nghiệm:</h6>
+                <div id="quizDetails"></div>
+                <button class="btn btn-primary me-2" id="reviewAnswersInfoBtn">
+                  <i class="fas fa-eye me-2"></i>Xem lại đáp án
+                </button>
+                <button class="btn btn-success" id="restartQuizInfoBtn">
+                  <i class="fas fa-redo me-2"></i>Làm lại trắc nghiệm
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Progress Section -->
+          <div class="card shadow-sm mt-3">
+            <div class="card-header bg-light">
+              <h5 class="mb-0">
+                <i class="fas fa-chart-line me-2"></i>Tiến độ
+              </h5>
+            </div>
+            <div class="card-body">
+              <div class="progress mb-2">
+                <div
+                  class="progress-bar"
+                  id="progressBar"
+                  role="progressbar"
+                  style="width: 0%"
+                ></div>
+              </div>
+              <small class="text-muted">
+                <span id="currentQuestion">0</span> /
+                <span id="totalQuestions">0</span> câu hỏi
+              </small>
+
+              <div class="mt-3">
+                <button
+                  class="btn btn-outline-primary btn-sm me-2"
+                  onclick="previousQuestion()"
+                  id="prevBtn"
+                  disabled
+                >
+                  <i class="fas fa-chevron-left"></i> Trước
+                </button>
+                <button
+                  class="btn btn-outline-primary btn-sm"
+                  onclick="nextQuestion()"
+                  id="nextBtn"
+                  disabled
+                >
+                  Tiếp <i class="fas fa-chevron-right"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Quiz Section -->
+        <div class="col-md-8">
+          <div class="card shadow-sm">
+            <div class="card-header bg-light">
+              <div class="d-flex justify-content-between align-items-center">
+                <h5 class="mb-0">
+                  <i class="fas fa-edit me-2"></i>Bài trắc nghiệm
+                </h5>
+                <div id="timerContainer" class="d-none">
+                  <div class="timer-display">
+                    <i class="fas fa-clock me-2"></i>
+                    <span id="timerDisplay">00:00</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="card-body">
+              <div id="quizContainer" class="text-center py-5">
+                <i class="fas fa-file-upload fa-3x text-muted mb-3"></i>
+                <h4 class="text-muted">Chưa có bài trắc nghiệm</h4>
+                <p class="text-muted">
+                  Vui lòng tải file JSON hoặc tạo bài mẫu để bắt đầu
+                </p>
+              </div>
+
+              <div id="questionContainer" class="d-none">
+                <div class="question-header mb-4">
+                  <h4 id="questionText"></h4>
+                  <small class="text-muted"
+                    >Câu hỏi <span id="questionNumber"></span
+                  ></small>
+                </div>
+
+                <div id="optionsContainer" class="mb-4">
+                  <!-- Options will be generated here -->
+                </div>
+
+                <div class="d-flex justify-content-between">
+                  <button
+                    class="btn btn-secondary"
+                    onclick="previousQuestion()"
+                    id="prevBtn2"
+                    disabled
+                  >
+                    <i class="fas fa-chevron-left me-2"></i>Câu trước
+                  </button>
+                  <button
+                    class="btn btn-success"
+                    onclick="submitQuiz()"
+                    id="submitBtn"
+                    disabled
+                  >
+                    <i class="fas fa-check me-2"></i>Nộp bài
+                  </button>
+                  <button
+                    class="btn btn-primary"
+                    onclick="nextQuestion()"
+                    id="nextBtn2"
+                    disabled
+                  >
+                    Câu tiếp<i class="fas fa-chevron-right ms-2"></i>
+                  </button>
+                </div>
+
+                <div class="d-flex justify-content-center mt-3 flex-wrap">
+                  <button
+                    class="btn btn-outline-secondary me-2 mb-2 d-none"
+                    id="markForReviewBtn"
+                    onclick="toggleMarkForReview()"
+                  >
+                    <i class="far fa-bookmark me-2"></i>Đánh dấu xem lại
+                  </button>
+                  <button
+                    class="btn btn-outline-info mb-2 d-none"
+                    id="reviewMarkedBtn"
+                    onclick="reviewMarkedQuestions()"
+                    disabled
+                  >
+                    <i class="fas fa-list-ul me-2"></i>Xem lại các câu đã đánh
+                    dấu (<span id="markedCount">0</span>)
+                  </button>
+                  <button
+                    class="btn btn-outline-warning mb-2 d-none"
+                    id="reshuffleBtn"
+                  >
+                    <i class="fas fa-random me-2"></i>Xáo trộn lại
+                  </button>
+                  <button
+                    class="btn btn-outline-secondary mb-2 d-none"
+                    id="showOrderBtn"
+                  >
+                    <i class="fas fa-list-ol me-2"></i>Xem thứ tự
+                  </button>
+                </div>
+
+                <!-- Explanation Container (for practice mode) -->
+                <div
+                  id="explanationContainer"
+                  class="mt-4 p-3 bg-light rounded shadow-sm d-none"
+                >
+                  <!-- Explanation will be loaded here -->
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Results Section -->
+          <div id="resultsContainer" class="card shadow-sm mt-3 d-none">
+            <div class="card-header bg-light">
+              <h5 class="mb-0"><i class="fas fa-trophy me-2"></i>Kết quả</h5>
+            </div>
+            <div class="card-body">
+              <div class="text-center mb-4">
+                <div class="score-circle">
+                  <h2 id="scorePercentage">0%</h2>
+                  <p class="mb-0">Điểm số</p>
+                </div>
+              </div>
+
+              <div class="row text-center mb-4">
+                <div class="col-md-4">
+                  <div class="stat-item">
+                    <h4 id="correctAnswers">0</h4>
+                    <small class="text-success">Đúng</small>
+                  </div>
+                </div>
+                <div class="col-md-4">
+                  <div class="stat-item">
+                    <h4 id="wrongAnswers">0</h4>
+                    <small class="text-danger">Sai</small>
+                  </div>
+                </div>
+                <div class="col-md-4">
+                  <div class="stat-item">
+                    <h4 id="totalAnswered">0</h4>
+                    <small class="text-info">Tổng cộng</small>
+                  </div>
+                </div>
+              </div>
+
+              <div class="text-center">
+                <button class="btn btn-primary me-2" id="reviewAnswersBtn">
+                  <i class="fas fa-eye me-2"></i>Xem lại đáp án
+                </button>
+                <button class="btn btn-outline-primary" id="restartQuizBtn">
+                  <i class="fas fa-redo me-2"></i>Làm lại
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Review Modal -->
+    <div class="modal fade" id="reviewModal" tabindex="-1">
+      <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title">
+              <i class="fas fa-eye me-2"></i>Xem lại đáp án
+            </h5>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+            ></button>
+          </div>
+          <div class="modal-body" id="reviewContent">
+            <!-- Review content will be generated here -->
+          </div>
+          <div class="modal-footer">
+            <button
+              type="button"
+              class="btn btn-secondary"
+              data-bs-dismiss="modal"
+            >
+              Đóng
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer
+      class="text-white text-center py-3 mt-5"
+      style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%)"
+    >
+      <div class="container">
+        <p class="mb-0">
+          <i class="fas fa-copyright me-2"></i>2024 - Bản quyền thuộc về
+          <strong>Vũ Linh</strong>
+        </p>
+        <small class="text-light">
+          <i class="fas fa-code me-1"></i>Ứng dụng Trắc nghiệm - Phát triển bởi
+          Vũ Linh
+        </small>
+      </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
